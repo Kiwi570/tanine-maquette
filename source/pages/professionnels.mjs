@@ -1,6 +1,8 @@
 /* Professionnels : ouverture plein cadre (réception au crépuscule), titre à gauche sur fond sombre ; six occasions ;
    formules sur devis en tableau ; le Grand banquet raconté ; avec ou sans alcool ; références ; carte d'appel. */
-import { html } from '../../outils/gabarit.mjs';
+import { html, brut } from '../../outils/gabarit.mjs';
+
+const VERRES = ["<svg class=\"bv\" viewBox=\"0 0 60 110\" aria-hidden=\"true\"><clipPath id=\"bv1\"><path d=\"M12 6C9 32 12 52 26 60h8c14-8 17-28 14-54z\"/></clipPath><rect class=\"bv-vin\" x=\"0\" y=\"20\" width=\"60\" height=\"44\" clip-path=\"url(#bv1)\"/><path d=\"M12 6C9 32 12 52 26 60h8c14-8 17-28 14-54zM30 60v40M18 104h24\" fill=\"none\" stroke=\"#1D1A17\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>", "<svg class=\"bv\" viewBox=\"0 0 60 110\" aria-hidden=\"true\"><clipPath id=\"bv2\"><path d=\"M12 6C9 32 12 52 26 60h8c14-8 17-28 14-54z\"/></clipPath><rect class=\"bv-vin\" x=\"0\" y=\"20\" width=\"60\" height=\"44\" clip-path=\"url(#bv2)\"/><path d=\"M12 6C9 32 12 52 26 60h8c14-8 17-28 14-54zM30 60v40M18 104h24\" fill=\"none\" stroke=\"#1D1A17\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>", "<svg class=\"bv\" viewBox=\"0 0 60 110\" aria-hidden=\"true\"><clipPath id=\"bv3\"><path d=\"M12 6C9 32 12 52 26 60h8c14-8 17-28 14-54z\"/></clipPath><rect class=\"bv-vin\" x=\"0\" y=\"20\" width=\"60\" height=\"44\" clip-path=\"url(#bv3)\"/><path d=\"M12 6C9 32 12 52 26 60h8c14-8 17-28 14-54zM30 60v40M18 104h24\" fill=\"none\" stroke=\"#1D1A17\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>", "<svg class=\"bv\" viewBox=\"0 0 60 110\" aria-hidden=\"true\"><clipPath id=\"bv4\"><path d=\"M12 6C9 32 12 52 26 60h8c14-8 17-28 14-54z\"/></clipPath><rect class=\"bv-vin\" x=\"0\" y=\"20\" width=\"60\" height=\"44\" clip-path=\"url(#bv4)\"/><path d=\"M12 6C9 32 12 52 26 60h8c14-8 17-28 14-54zM30 60v40M18 104h24\" fill=\"none\" stroke=\"#1D1A17\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>"];
 
 export const page = { cle: 'professionnels', fichier: 'professionnels', imagePartage: 'grok/pro-ouverture-1280.webp' };
 
@@ -48,7 +50,7 @@ export default (c) => {
     <div>
       <h2 data-anime="lignes">${t('banquetT')}</h2>
       <p data-anime>${t('banquet')}</p>
-      <ol class="banquet-etapes" data-anime="cascade">${[1, 2, 3, 4].map((i) => html`<li>${t('b' + i)}</li>`)}</ol>
+      <ol class="banquet-verres">${[1, 2, 3, 4].map((i) => html`<li${i === 1 ? brut(' data-effet="banquet"') : ''}>${brut(VERRES[i - 1])}<span>${t('b' + i)}</span></li>`)}</ol>
       <p data-anime>${c.lien('contact', { ancre: 'devis', params: 'formule=grand-banquet&occasion=entreprise', classe: 'lien-fleche', texte: t('banquetLien') })}</p>
     </div>
   </div>

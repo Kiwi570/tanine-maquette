@@ -37,8 +37,8 @@ export default (c) => {
 
 <section class="occasions conteneur" id="occasions">
   <h2 data-anime="lignes">${t('occasionsT')}</h2>
-  <ul class="occasions-liste" data-anime="cascade">
-    ${[1, 2, 3, 4, 5, 6, 7].map((i) => html`<li>${t('o' + i)}</li>`)}
+  <ul class="occasions-liste">
+    ${[1, 2, 3, 4, 5, 6, 7].map((i) => html`<li${i === 1 ? brut(' data-effet="occasions"') : ''} style="--r:${[-6, 4, -3, 7, -5, 3, -4][i - 1]}">${t('o' + i)}</li>`)}
   </ul>
   <p class="occasions-texte" data-anime>${t('occasionsTexte')}</p>
 </section>
@@ -50,7 +50,7 @@ export default (c) => {
       ${c.media({ nom: photos[f.id][0], alt: c.donnees.images[photos[f.id][0]].alt, cadrage: photos[f.id][1], classe: 'fiche-media', sizes: '(max-width: 760px) 100vw, 40vw', attrs: 'data-anime="rideau"' })}
       <div class="fiche-texte">
         <h3>${f.nom}</h3>
-        <p class="fiche-prix" data-prix><small>${f.avant}</small> ${f.prix} <small>${f.unite}</small></p>
+        <p class="fiche-prix" data-prix><small>${f.avant}</small> <span data-compteur="${parseInt(f.prix, 10)}">${parseInt(f.prix, 10)}</span>&nbsp;€ <small>${f.unite}</small></p>
         <p class="fiche-phrase">${f.phrase}</p>
         <dl class="fiche-faits">
           <div><dt>${t('invites')}</dt><dd>${f.invites}</dd></div>

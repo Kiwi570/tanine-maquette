@@ -5,10 +5,107 @@
      et l'ardoise des formules vient en plein écran ;
    - verre (appel final) : le verre du logo se remplit quand on arrive en bas de l'accueil ;
    - carte (page Carte cadeau) : la carte se compose en direct avec le formulaire. */
-import { demarrer, versObjet, aller } from './socle/index.js?v=1';
+import { demarrer, versObjet, aller, boucle, quand } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
+const racine = document.documentElement;
+const retour = () => racine.dataset.arrivee === 'retour' || racine.classList.contains('secours');
+
+/* ——— v2 : petites mises en scène, une par section quand le contenu s'y prête ——— */
+/* Guirlande au-dessus de Michel : les ampoules s'allument une à une à la fin de l'intro, puis scintillent (boucle à l'écran seulement). */
+function guirlande() {
+  const g = document.querySelector('.guirlande-hero');
+  if (!g) return;
+  const amp = [...g.querySelectorAll('.gh-ampoule')];
+  const allumer = (direct) => amp.forEach((a, i) => (direct ? a.classList.add('allumee') : setTimeout(() => a.classList.add('allumee'), 110 * i)));
+  if (retour()) allumer(true); else quand('pret', () => setTimeout(() => allumer(false), 250));
+  boucle(g, (dt, t) => amp.forEach((a, i) => a.style.setProperty('--eclat', (0.34 + 0.16 * Math.sin(t * 2.1 + i * 1.7)).toFixed(3))));
+}
+
+/* Pictos des promesses : déclencheur sur la section, gardé (drapeau), jamais sur les éléments eux-mêmes. */
+function pictos() {
+  const ul = document.querySelector('.promesses');
+  if (!ul) return;
+  if (retour() || !ST) { ul.classList.add('trace'); return; }
+  let fait = false;
+  ST.create({ trigger: ul.closest('section'), start: 'top 60%', onEnter: () => {
+    if (fait || !gsap) { ul.classList.add('trace'); return; }
+    fait = true;
+    const icones = [...ul.querySelectorAll('.promesse-icone svg')];
+    icones.forEach((svg, i) => {
+      gsap.fromTo(svg, { scale: 0.7, rotation: -8 }, { scale: 1, rotation: 0, duration: 0.7, delay: i * 0.18, ease: 'back.out(2)' });
+      gsap.fromTo(svg.querySelectorAll('[pathLength]'), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.1, delay: i * 0.18, ease: 'power2.inOut' });
+      gsap.fromTo(svg.querySelectorAll('.pv-vin'), { scaleY: 0, transformOrigin: '50% 100%' }, { scaleY: 1, duration: 0.8, delay: i * 0.18 + 0.8, ease: 'power3.out' });
+    });
+    ul.classList.add('trace');
+  } });
+}
+
+/* Parcours de Clémence : le bouchon descend le trait au défilement et allume les étapes passées. */
+function bouchon() {
+  const p = document.querySelector('.parcours');
+  const b = p && p.querySelector('.bouchon');
+  if (!b || !gsap || !ST) return;
+  const lis = [...p.querySelectorAll('li')];
+  let haut = 0, pos = [];
+  const mesurer = () => { haut = Math.max(0, p.querySelector('ol').offsetHeight - 22); pos = lis.map((li) => li.offsetTop); };
+  const maj = (pr) => { const y = pr * haut; gsap.set(b, { y }); lis.forEach((li, i) => li.classList.toggle('atteint', y + 14 >= pos[i])); };
+  mesurer();
+  ST.create({ trigger: p, start: 'top 75%', end: 'bottom 50%', scrub: 0.5, onUpdate: (st) => maj(st.progress), onRefresh: (st) => { mesurer(); maj(st.progress); } });
+}
+
+/* Avis : les étiquettes se posent en pivotant légèrement (2 degrés au plus, droites à l'arrivée). */
+function etiquettes() {
+  const sec = document.querySelector('section.avis');
+  const ul = sec && sec.querySelector('.avis-liste');
+  if (!ul || !gsap || !ST) return;
+  if (retour()) { ul.classList.add('posees'); return; }
+  let fait = false;
+  ST.create({ trigger: sec, start: 'top 70%', onEnter: () => {
+    if (fait) return; fait = true; ul.classList.add('posees');
+    gsap.fromTo(ul.querySelectorAll('.etiquette'), { y: 50, rotation: (i) => [-2, 1.5, -1.5][i % 3] }, { y: 0, rotation: 0, duration: 0.9, stagger: 0.12, ease: 'back.out(1.6)' });
+  } });
+}
+
+/* Sur la route de Michel : le petit camion roule au défilement et allume les villes passées. */
+function tournee() {
+  const t = document.querySelector('.tournee');
+  if (!t || !gsap || !ST) return;
+  const piste = t.querySelector('.tournee-piste'), m = t.querySelector('.tournee-michel');
+  const etapes = [...t.querySelectorAll('.tournee-etapes li')];
+  let L = 0, pos = [];
+  const mesurer = () => {
+    L = piste.clientWidth;
+    const r0 = piste.getBoundingClientRect().left;
+    pos = etapes.map((li) => { const r = li.getBoundingClientRect(); return r.left + r.width / 2 - r0; });
+  };
+  const maj = (pr) => { const x = pr * L; gsap.set(m, { x }); etapes.forEach((li, i) => li.classList.toggle('passee', x + 6 >= pos[i])); };
+  ST.create({ trigger: t, start: 'top 90%', end: 'bottom 45%', scrub: 0.6, onUpdate: (st) => maj(st.progress), onRefresh: (st) => { mesurer(); maj(st.progress); } });
+}
+
+/* Particuliers : les pastilles d'occasion tombent et rebondissent, une fois. */
+function occasions() {
+  const ul = document.querySelector('.occasions-liste');
+  if (!ul || !gsap || !ST) return;
+  if (retour()) { ul.classList.add('posees'); return; }
+  let fait = false;
+  ST.create({ trigger: ul.closest('section'), start: 'top 70%', onEnter: () => {
+    if (fait) return; fait = true; ul.classList.add('posees');
+    const li = [...ul.children];
+    gsap.fromTo(li, { y: -90, rotation: (i, el) => parseFloat(el.style.getPropertyValue('--r')) || 0 }, { y: 0, rotation: 0, duration: 1.1, ease: 'bounce.out', stagger: 0.07 });
+    gsap.fromTo(li, { opacity: 0 }, { opacity: 1, duration: 0.2, stagger: 0.07 });
+  } });
+}
+
+/* Professionnels : les quatre verres du Grand banquet se remplissent l'un après l'autre au défilement. */
+function banquet() {
+  const ol = document.querySelector('.banquet-verres');
+  if (!ol || !ST) return;
+  const lis = [...ol.children];
+  const maj = (p) => lis.forEach((li, i) => li.style.setProperty('--plein', Math.max(0, Math.min(1, p * 4 - i)).toFixed(3)));
+  ST.create({ trigger: ol, start: 'top 85%', end: 'bottom 40%', scrub: 0.5, onUpdate: (st) => maj(st.progress), onRefresh: (st) => maj(st.progress) });
+}
 
 /* ——— Le moment : Michel s'ouvre ——— */
 function sceneMichel() {
@@ -114,7 +211,7 @@ function devis() {
       if (ch.type === 'radio' || ch.type === 'checkbox') ch.checked = ch.value === v; else ch.value = v;
     });
   });
-  import('./fpe.js?v=1').then((m) => m.init(fpe, { mailto: 'contact@tanine.fr', sujet: 'Demande de devis Tanine' })).catch((e) => console.error(e));
+  import('./fpe.js?v=2').then((m) => m.init(fpe, { mailto: 'contact@tanine.fr', sujet: 'Demande de devis Tanine' })).catch((e) => console.error(e));
   fpe.addEventListener('formulaire:envoye', () => {
     const fin = fpe.querySelector('.fpe__fin');
     if (fin) setTimeout(() => { aller(fin.getBoundingClientRect().top + scrollY - 120); fin.focus({ preventScroll: true }); }, 60);
@@ -131,6 +228,13 @@ demarrer({
     verreFinal();
     carteCadeau();
     devis();
+    guirlande();
+    pictos();
+    bouchon();
+    etiquettes();
+    tournee();
+    occasions();
+    banquet();
   },
   /* Intro, moins de 3 s : le cœur du verre rougit, le vin monte, la ligne « Bar · Cave · Nomade » apparaît,
      puis le verre glisse jusqu'à l'objet d'ouverture de la page et le panneau s'ouvre en cercle depuis lui. */

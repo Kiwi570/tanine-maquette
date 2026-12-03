@@ -126,6 +126,61 @@
       },
       "effetsRetires": [],
       "notes": "Volet et auvent de Michel animés par variables CSS (transform-box: view-box) : GSAP sur un groupe SVG avec transformOrigin décalait l'auvent de toute la hauteur de sa boîte."
+    },
+    {
+      "version": 2,
+      "skill": "v11.2",
+      "perimetre": [
+        "accueil",
+        "particuliers",
+        "professionnels",
+        "carte-cadeau",
+        "contact",
+        "404"
+      ],
+      "demande": "plus de petites animations fun, comme les maquettes de la skill précédente (exemple : manager-360)",
+      "etapes": [
+        {
+          "etape": "petites mises en scène (guirlande, pictos, bouchon, étiquettes, tournée, occasions, verres du banquet, survols)",
+          "budget": 25,
+          "debut": "2026-12-03T18:08:00+01:00",
+          "fin": "2026-12-03T18:15:00+01:00"
+        },
+        {
+          "etape": "audit, corrections",
+          "budget": 15,
+          "debut": "2026-12-03T18:16:00+01:00",
+          "fin": "2026-12-03T18:41:00+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-03T18:41:00+01:00",
+          "fin": "2026-12-03T18:44:00+01:00"
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "réponse sur la v2",
+          "debut": "2026-12-03T17:41:00+01:00",
+          "fin": "2026-12-03T18:07:00+01:00"
+        }
+      ],
+      "allersRetours": 1,
+      "modules": [
+        "formulaire-par-etapes"
+      ],
+      "wouhaou": null,
+      "audit": {
+        "niveau": "standard + passe des formats (complet, mesures et écran)",
+        "echecsPremierPassage": 0,
+        "passes": 2,
+        "minutesDePasses": 27,
+        "relances": 0,
+        "corrections": []
+      },
+      "effetsRetires": [],
+      "notes": "Transition CSS de stroke-dashoffset (pathLength=1) restée figée à 1px dans Chromium : traits animés par GSAP."
     }
   ]
 }

@@ -663,3 +663,63 @@ html:not(.js) .michel-camion, html.secours .michel-camion { margin: clamp(60px, 
 @media (max-width: 900px) and (min-width: 761px) and (min-height: 501px) { .ardoise-liste { grid-template-columns: minmax(0, 1fr); gap: 10px; } .af-phrase { display: none; } .ardoise-formule a { padding: 12px 16px; } }
 .fpe__nom { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.2; }
 @media (max-width: 760px) { .af-prix small:last-child { display: none; } }
+
+/* ——— v2 : petites mises en scène ——— */
+/* Guirlande au-dessus de la photo de Michel : les ampoules s'allument une à une, puis scintillent. */
+.guirlande-hero { position: absolute; z-index: 2; left: -3%; right: -3%; top: -18px; width: 106%; max-width: none; height: auto; overflow: visible; pointer-events: none; }
+.gh-bulbe { fill: #E9E1CF; stroke: #8F897F; stroke-width: 1.5; }
+.gh-halo { fill: #FFD27A; opacity: 0; }
+.gh-ampoule.allumee .gh-bulbe { fill: #FFD27A; stroke: #C9A050; }
+.gh-ampoule.allumee .gh-halo { opacity: var(--eclat, .45); }
+html:not(.js) .gh-bulbe, html.secours .gh-bulbe, html[data-arrivee="retour"] .gh-bulbe { fill: #FFD27A; }
+@media (max-width: 760px) { .guirlande-hero { top: -10px; } }
+
+/* Pictos des promesses : le trait se dessine, puis le vin (ou la vitre) se remplit. */
+.promesse-icone svg { overflow: visible; transform-origin: 50% 60%; }
+.promesse-icone path[pathLength], .promesse-icone circle[pathLength] { stroke-dasharray: 1; stroke-dashoffset: 0; }
+.promesse-icone .pv-vin { fill: var(--rose); stroke: none; transform-box: fill-box; transform-origin: 50% 100%; }
+html.js:not(.secours):not([data-arrivee="retour"]) .promesses:not(.trace) .promesse-icone [pathLength] { stroke-dashoffset: 1; }
+html.js:not(.secours):not([data-arrivee="retour"]) .promesses:not(.trace) .pv-vin { transform: scaleY(0); }
+html.js:not(.secours):not([data-arrivee="retour"]) .promesses:not(.trace) .promesse-icone svg { transform: scale(.7) rotate(-8deg); }
+
+/* Parcours de Clémence : un bouchon descend le trait et allume les étapes. */
+.bouchon { position: absolute; left: -1px; top: 0; width: 18px; height: 25px; z-index: 2; will-change: transform; }
+.bouchon svg { width: 100%; height: 100%; }
+html:not(.js) .bouchon, html.secours .bouchon { display: none; }
+.parcours li::before { transition: background-color .3s, border-color .3s; }
+.parcours li.atteint::before { background: var(--accent); }
+.parcours li.atteint strong { color: var(--accent); }
+
+/* Avis en étiquettes de bouteille. */
+.etiquette { position: relative; border-radius: 6px 6px var(--rayon) var(--rayon); }
+.etiquette::before { content: ''; position: absolute; top: 12px; left: 50%; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; background: var(--fond); box-shadow: inset 0 1px 2px rgba(0, 0, 0, .25); }
+.etiquette blockquote { padding-top: 14px; }
+
+/* Sur la route de Michel. */
+.tournee { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--ligne); }
+.tournee-titre { font-weight: 600; margin: 0 0 8px; }
+.tournee-piste { position: relative; height: 40px; margin: 0 14px; }
+.tournee-piste::before { content: ''; position: absolute; left: 0; right: 0; bottom: 4px; height: 4px; border-radius: 2px; background: repeating-linear-gradient(90deg, var(--texte) 0 14px, transparent 14px 24px); opacity: .55; }
+.tournee-michel { position: absolute; left: 0; bottom: 6px; width: 54px; height: 30px; margin-left: -27px; will-change: transform; }
+.tournee-michel svg { width: 100%; height: 100%; }
+.tournee-etapes { list-style: none; margin: 8px 0 0; padding: 0; display: flex; justify-content: space-between; gap: 4px; }
+.tournee-etapes li { font-size: .9rem; font-weight: 600; color: var(--texte-doux); position: relative; padding-top: 10px; transition: color .3s; }
+.tournee-etapes li::before { content: ''; position: absolute; left: 50%; top: -6px; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; background: var(--fond); border: 2px solid var(--texte-doux); transition: background-color .3s, border-color .3s; }
+.tournee-etapes li.passee { color: var(--texte); }
+.tournee-etapes li.passee::before { background: var(--accent); border-color: var(--accent); }
+@media (max-width: 420px) { .tournee-etapes li { font-size: .8125rem; } }
+html:not(.js) .tournee-michel, html.secours .tournee-michel { left: 100%; }
+
+/* Particuliers : les pastilles d'occasion tombent et rebondissent. */
+html.js:not(.secours):not([data-arrivee="retour"]) .occasions-liste:not(.posees) li { opacity: 0; }
+.occasions-liste li { will-change: transform; }
+
+/* Professionnels : les quatre verres du Grand banquet se remplissent. */
+.banquet-verres { list-style: none; margin: 0 0 18px; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.banquet-verres li { display: grid; justify-items: center; gap: 6px; text-align: center; padding: 12px 6px; border-radius: 14px; background: var(--eau); }
+.banquet-verres span { font-family: var(--police-titres); font-size: 1.05rem; line-height: 1.2; }
+.bv { width: 46px; height: auto; overflow: visible; }
+.bv-vin { fill: var(--accent); transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(var(--plein, 1)); }
+html.js:not(.secours):not([data-arrivee="retour"]) .banquet-verres li { --plein: 0; }
+@media (max-width: 420px) { .banquet-verres { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+html.js:not(.secours):not([data-arrivee="retour"]) .avis-liste:not(.posees) .etiquette { opacity: 0; }

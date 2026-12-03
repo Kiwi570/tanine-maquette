@@ -1,12 +1,20 @@
 … fichiers
   fait en 0 s
 … mesures
-  15/78
-  39/78
-  60/78
-  fait en 111 s
+  16/234
+  40/234
+  68/234
+  92/234
+  122/234
+  148/234
+  168/234
+  197/234
+  215/234
+  fait en 293 s
 … mesures:balayage
-  fait en 21 s
+  fait en 48 s
+… ecran
+  fait en 14 s
 
-Échecs : 0 · À regarder : 3 · Non lancé : 0
-Rapport : /home/claude/tanine-maquette/_audit/rapport/rapport.md (passe 20261203-161832-complet-cible-partiel)
+Échecs : 0 · À regarder : 10 · Non lancé : 0
+Rapport : /home/claude/tanine-maquette/_audit/rapport/rapport.md (passe 20261203-173345-complet-partiel)

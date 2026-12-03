@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FAF6EF">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -129,8 +129,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="occasions conteneur" id="occasions">
   <h2 data-anime="lignes">Pour quelles occasions ?</h2>
-  <ul class="occasions-liste" data-anime="cascade">
-    <li>Anniversaire</li><li>EVJF et EVG</li><li>Mariage</li><li>Repas de fête</li><li>Soirée entre amis</li><li>Retrouvailles en famille</li><li>Crémaillère</li>
+  <ul class="occasions-liste">
+    <li data-effet="occasions" style="--r:-6">Anniversaire</li><li style="--r:4">EVJF et EVG</li><li style="--r:-3">Mariage</li><li style="--r:7">Repas de fête</li><li style="--r:-5">Soirée entre amis</li><li style="--r:3">Retrouvailles en famille</li><li style="--r:-4">Crémaillère</li>
   </ul>
   <p class="occasions-texte" data-anime>Vous recevez, Tanine s&#39;occupe des vins, de la verrerie, du service et de l&#39;animation. Vos invités découvrent des vins d&#39;artisans, sans jargon.</p>
 </section>
@@ -145,7 +145,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
       <div class="fiche-texte">
         <h3>Bar à vins</h3>
-        <p class="fiche-prix" data-prix><small>dès</small> 15 € <small>par personne</small></p>
+        <p class="fiche-prix" data-prix><small>dès</small> <span data-compteur="15">15</span>&nbsp;€ <small>par personne</small></p>
         <p class="fiche-phrase">Vous recevez, je tiens le bar et j&#39;anime.</p>
         <dl class="fiche-faits">
           <div><dt>Invités</dt><dd>6 à 60 invités</dd></div>
@@ -164,7 +164,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
       <div class="fiche-texte">
         <h3>Dégustation</h3>
-        <p class="fiche-prix" data-prix><small>dès</small> 350 € <small>jusqu&#39;à 12 personnes</small></p>
+        <p class="fiche-prix" data-prix><small>dès</small> <span data-compteur="350">350</span>&nbsp;€ <small>jusqu&#39;à 12 personnes</small></p>
         <p class="fiche-phrase">Un petit groupe autour d&#39;une table, un thème.</p>
         <dl class="fiche-faits">
           <div><dt>Invités</dt><dd>6 à 12 personnes</dd></div>
@@ -183,7 +183,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
       <div class="fiche-texte">
         <h3>Grand banquet</h3>
-        <p class="fiche-prix" data-prix><small>dès</small> 30 € <small>par personne</small></p>
+        <p class="fiche-prix" data-prix><small>dès</small> <span data-compteur="30">30</span>&nbsp;€ <small>par personne</small></p>
         <p class="fiche-phrase">Le jeu d&#39;équipe autour du vin.</p>
         <dl class="fiche-faits">
           <div><dt>Invités</dt><dd>8 à 40 personnes</dd></div>
