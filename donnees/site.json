@@ -1,0 +1,15 @@
+{
+  "nom": "Tanine",
+  "adresse": "https://tanine-maquette.vercel.app",
+  "siteActuel": "www.tanine.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "particuliers", "professionnels", "carte-cadeau", "contact"],
+  "actionEntete": { "page": "contact", "ancre": "devis" },
+  "couleurs": { "fond": "#FAF6EF", "texte": "#1D1A17", "voile": "#6E0812", "theme": "#FAF6EF", "ouverture": "#FAF6EF", "menu": "#6E0812" },
+  "formeVoile": "iris",
+  "contact": { "telephone": "07 45 24 66 24", "telephoneLien": "+33745246624", "email": "contact@tanine.fr", "adresse": "Secteur d'Auffay, Seine-Maritime" },
+  "polices": ["/assets/fonts/young-serif-latin-400-normal.woff2", "/assets/fonts/figtree-latin-400-normal.woff2"],
+  "imagePartage": "michel-comptoir-1280.webp",
+  "curseur": false
+}

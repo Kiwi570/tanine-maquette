@@ -1,0 +1,14 @@
+[
+  { "id": "bar-a-vins", "nom": "Bar à vins", "prix": "15 €", "avant": "dès", "unite": "par personne", "invites": "6 à 60 invités", "vins": "2 à 6 vins", "duree": "30 min à 3 h",
+    "phrase": "Vous recevez, je tiens le bar et j'anime.",
+    "detail": "Les vins sont choisis ensemble selon le repas, les goûts, les invités et le budget. Je les fournis, je les livre et je les sers le jour J. Au-delà de 60 invités, sur demande.",
+    "options": "Petite animation ou jeu, buffet traiteur ou planches charcuterie et fromages, Michel le camion vintage." },
+  { "id": "degustation", "nom": "Dégustation", "prix": "350 €", "avant": "dès", "unite": "jusqu'à 12 personnes", "invites": "6 à 12 personnes", "vins": "4 à 6 vins", "duree": "2 h",
+    "phrase": "Un petit groupe autour d'une table, un thème.",
+    "detail": "Trois thèmes : Initiation, pour les bases de la dégustation ; Vins normands, produits près de chez nous ; Prestige, pour les grandes bouteilles. Au-delà de 12 personnes, ou avec planches et buffet, sur devis.",
+    "options": "Planches ou buffet en complément, sur devis." },
+  { "id": "grand-banquet", "nom": "Grand banquet", "prix": "30 €", "avant": "dès", "unite": "par personne", "invites": "8 à 40 personnes", "vins": "4 vins", "duree": "1 h",
+    "phrase": "Le jeu d'équipe autour du vin.",
+    "detail": "Une expérience collective et ludique : des équipes, des épreuves et des dégustations, où l'on goûte, réfléchit, observe et se mesure aux autres.",
+    "options": "Version sans alcool possible pour les entreprises." }
+]

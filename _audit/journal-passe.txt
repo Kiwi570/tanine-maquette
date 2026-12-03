@@ -1,0 +1,12 @@
+… fichiers
+  fait en 0 s
+… mesures
+  15/78
+  39/78
+  60/78
+  fait en 111 s
+… mesures:balayage
+  fait en 21 s
+
+Échecs : 0 · À regarder : 3 · Non lancé : 0
+Rapport : /home/claude/tanine-maquette/_audit/rapport/rapport.md (passe 20261203-161832-complet-cible-partiel)

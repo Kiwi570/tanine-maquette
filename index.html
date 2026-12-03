@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tanine : sommellerie nomade et bar à vins mobile en Normandie</title>
+<meta name="description" content="Clémence Pinna, sommelière, vient chez vous avec Michel, son camion vintage : bar à vins, dégustations et Grand banquet pour les particuliers et les entreprises, en Normandie et en Île-de-France.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://tanine-maquette.vercel.app/">
+<style>:root{--fond:#FAF6EF;--texte:#1D1A17;--voile-fond:#6E0812;--ouverture-fond:#FAF6EF;--menu-fond:#6E0812}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FAF6EF">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tanine">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Tanine : sommellerie nomade et bar à vins mobile en Normandie">
+<meta property="og:description" content="Clémence Pinna, sommelière, vient chez vous avec Michel, son camion vintage : bar à vins, dégustations et Grand banquet pour les particuliers et les entreprises, en Normandie et en Île-de-France.">
+<meta property="og:url" content="https://tanine-maquette.vercel.app/">
+<meta property="og:image" content="https://tanine-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tanine, le vin devient une expérience : Michel, le camion de Tanine, volet levé">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Tanine","url":"https://tanine-maquette.vercel.app/","telephone":"+33745246624","email":"contact@tanine.fr","founder":{"@type":"Person","name":"Clémence Pinna","jobTitle":"Sommelière"},"areaServed":["Normandie","Île-de-France"],"address":{"@type":"PostalAddress","addressLocality":"Auffay","addressRegion":"Normandie","addressCountry":"FR"},"description":"Sommellerie nomade en Normandie : bar à vins mobile avec Michel, camion vintage, dégustations et animations œnologiques pour les particuliers et les entreprises.","sameAs":["https://www.instagram.com/tanine_clemencepinna/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="30" height="60"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="logo-verre" data-ouverture-objet>
+    <img class="logo-verre-trait" src="/assets/images/logo-tanine.png" alt="" width="640" height="312">
+    <span class="logo-verre-vin"></span><span class="logo-verre-coeur"></span>
+  </div>
+  <p class="ouverture-ligne">Bar · Cave · Nomade</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Tanine" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo-tanine.png" alt="" width="640" height="312">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/particuliers" data-libelle="Particuliers">Particuliers</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/carte-cadeau" data-libelle="Carte cadeau">Carte cadeau</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#devis" data-libelle="Contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/particuliers" class="menu-lien" data-libelle="Particuliers">Particuliers</a></li><li style="--i:2"><a href="/professionnels" class="menu-lien" data-libelle="Professionnels">Professionnels</a></li><li style="--i:3"><a href="/carte-cadeau" class="menu-lien" data-libelle="Carte cadeau">Carte cadeau</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33745246624">Appeler 07 45 24 66 24</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero" id="debut">
+  <div class="hero-texte">
+    <p class="surtitre" data-anime="gsap">Sommelière nomade, en Normandie</p>
+    <h1 class="hero-titre" data-anime="gsap"><span class="ligne-masque"><span class="hero-ligne">Le vin devient</span></span><span class="ligne-masque"><span class="hero-ligne">une expérience</span></span></h1>
+    <p class="hero-intro masque-ecran-bas" data-anime="gsap">Clémence Pinna arrive avec Michel, son camion vintage : des vins d&#39;artisans, la verrerie, le service et l&#39;animation. Vous recevez, elle s&#39;occupe du reste.</p>
+    <div class="hero-actions" data-anime="gsap">
+      <a href="/contact#devis" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Demander un devis</a>
+      <a class="bouton bouton--contour" href="#formules" data-sans-transition>Voir les formules</a>
+    </div>
+    <p class="hero-info" data-info-cle data-anime="gsap">Devis sous 24 à 48 h · Normandie et Île-de-France</p>
+  </div>
+  <div class="hero-image">
+    <figure class="media hero-media" data-iris-centre data-fx="parallaxe" data-fx-force="6" style="--cadrage:45% 40%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/michel-comptoir-mobile-640.webp 640w, /assets/images/michel-comptoir-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 48vw">
+    <img src="/assets/images/michel-comptoir-1280.webp" srcset="/assets/images/michel-comptoir-640.webp 640w, /assets/images/michel-comptoir-960.webp 960w, /assets/images/michel-comptoir-1280.webp 1280w, /assets/images/michel-comptoir-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 48vw" alt="Michel, fourgon vintage blanc en tôle ondulée, volet levé sur une ardoise et un comptoir en bois" width="1280" height="1600" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="pretexte" id="pretexte">
+  <div class="conteneur pretexte-grille">
+    <div class="pretexte-texte">
+      <h2 data-anime="lignes">Chez Tanine, le vin est un prétexte.</h2>
+      <p class="pretexte-intro" data-anime="mots">Un prétexte pour découvrir un vigneron, partager ses impressions et passer un bon moment ensemble. Le bon vin n&#39;est réservé ni à une élite ni aux connaisseurs : nul besoin de s&#39;y connaître pour en profiter.</p>
+      <ul class="promesses" data-anime="cascade">
+        <li><span class="promesse-icone"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M20 4h8v9c0 3 6 5 6 12v17a2 2 0 0 1-2 2H16a2 2 0 0 1-2-2V25c0-7 6-9 6-12z"/><path d="M14 27h20M14 36h20"/></svg></span><h3>Des vins d&#39;artisans</h3><p>Des vins qui ont une histoire, choisis chez des vignerons artisans, à prix abordables.</p></li>
+        <li><span class="promesse-icone"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 4h20c1 10-2 17-10 18C16 21 13 14 14 4z"/><path d="M24 22v18M16 44h16M15 12h18"/></svg></span><h3>Une sommelière, pas un jury</h3><p>Une professionnelle passée par les vignes, les chais et la Maison Pic, jamais intimidante.</p></li>
+        <li><span class="promesse-icone"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 34V14a3 3 0 0 1 3-3h24l6 9 6 3v11z"/><circle cx="13" cy="36" r="4"/><circle cx="35" cy="36" r="4"/><path d="M8 17h18v8H8z"/></svg></span><h3>Je viens à vous</h3><p>Chez vous, dans un jardin ou dans vos locaux, avec Michel si vous le souhaitez.</p></li>
+      </ul>
+    </div>
+    <figure class="media pretexte-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/verre-roses-1600.webp" srcset="/assets/images/verre-roses-1024.webp 1024w, /assets/images/verre-roses-1168.webp 1168w, /assets/images/verre-roses-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 38vw" alt="Des vins d&#39;artisans : un verre de vin blanc et des roses sur le comptoir de Michel" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="michel" id="formules" data-moment data-scene data-entete-cache data-masque-barre aria-labelledby="michel-titre">
+  <div class="michel-collant" data-collant>
+    <div class="michel-ciel" aria-hidden="true"><span class="ciel-or"></span><span class="michel-soleil"></span></div>
+    <svg class="michel-collines" viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+<path class="c1" d="M0 150C200 96 380 140 560 104S960 60 1160 118 1480 84 1600 120V420H0z" fill="#BCD0BE"/>
+<g class="c2"><path d="M0 236C240 176 420 222 640 190S1040 158 1260 204 1500 176 1600 196V420H0z" fill="#9DBEA6"/>
+<g transform="translate(1150 150)"><path d="M0 50V18L40 0l40 18v32z" fill="#F4EFE6"/><path d="M0 18L40 0l40 18" fill="none" stroke="#7A5A44" stroke-width="5"/><path d="M12 22v28M28 16v34M52 16v34M68 22v28M0 34h80M12 22l16 28M52 16l16 34" stroke="#7A5A44" stroke-width="3"/></g></g>
+<g fill="#6F9B7B"><circle cx="620" cy="196" r="20"/><circle cx="660" cy="190" r="16"/><circle cx="760" cy="186" r="18"/><circle cx="860" cy="180" r="20"/><circle cx="900" cy="186" r="14"/></g>
+<g class="c3"><path d="M0 318C260 276 520 304 800 284S1300 258 1600 292V420H0z" fill="#86AF92"/>
+<g fill="#5E8B6C"><circle cx="120" cy="278" r="30"/><circle cx="150" cy="266" r="24"/><circle cx="420" cy="280" r="28"/><circle cx="452" cy="290" r="22"/><circle cx="980" cy="262" r="30"/><circle cx="1010" cy="272" r="22"/><circle cx="1420" cy="272" r="26"/><circle cx="1450" cy="284" r="20"/></g>
+<g fill="#E98A97"><circle cx="132" cy="262" r="3"/><circle cx="148" cy="282" r="3"/><circle cx="432" cy="268" r="3"/><circle cx="992" cy="252" r="3"/><circle cx="1004" cy="280" r="3"/><circle cx="1432" cy="262" r="3"/></g>
+<g fill="#7A5A44"><rect x="132" y="296" width="6" height="22"/><rect x="432" y="296" width="6" height="22"/><rect x="992" y="282" width="6" height="22"/><rect x="1430" y="290" width="6" height="22"/></g></g>
+</svg>
+    <div class="michel-route" aria-hidden="true"><span></span></div>
+    <div class="michel-titre">
+      <h2 id="michel-titre">Michel arrive, la soirée commence.</h2>
+      <p class="masque-ecran-bas">Un fourgon vintage, un comptoir en bois, une ardoise à la craie : le bar arrive tout monté.</p>
+    </div>
+    <div class="michel-camion" data-effet="michel" role="img" aria-label="Michel, fourgon vintage blanc en tôle ondulée, volet levé sur une ardoise et un comptoir en bois"><svg class="camion-svg" viewBox="0 0 900 440" aria-hidden="true" focusable="false">
+<ellipse cx="450" cy="420" rx="390" ry="13" fill="#1D1A17" opacity=".16"/>
+<g class="carrosserie">
+<path d="M60 372V124q0-26 26-26h554q32 0 50 24l52 84q54 8 70 46l8 92q2 28-24 28z" fill="#F4F0E7"/>
+<path d="M60 372V124q0-26 26-26h554q32 0 50 24l52 84q54 8 70 46l8 92q2 28-24 28z" fill="none" stroke="#CFC7B8" stroke-width="3"/>
+<g stroke="#DED7CA" stroke-width="3" fill="none"><path d="M70 262H640"/><path d="M70 274H640"/><path d="M70 286H640"/><path d="M70 298H640"/><path d="M70 310H640"/><path d="M70 322H640"/><path d="M70 334H640"/><path d="M86 107H648"/></g>
+<rect x="60" y="350" width="760" height="22" fill="#E4DDCF"/>
+<path d="M664 128h28l44 78h-72z" fill="#33403F"/><path d="M672 136h14l30 54" stroke="#56686A" stroke-width="4" fill="none"/>
+<path d="M652 112V350" stroke="#D2CABC" stroke-width="3"/><rect x="664" y="232" width="20" height="6" rx="3" fill="#B8B1A5"/>
+<circle cx="806" cy="270" r="14" fill="#F6E6B8" stroke="#C9C2B6" stroke-width="4"/>
+<rect x="800" y="332" width="36" height="18" rx="7" fill="#BDB6AA"/><rect x="46" y="340" width="26" height="16" rx="6" fill="#BDB6AA"/>
+<path d="M128 372a62 62 0 0 1 124 0z" fill="#2A2522"/><path d="M658 372a62 62 0 0 1 124 0z" fill="#2A2522"/>
+</g>
+<g class="roue"><circle cx="190" cy="374" r="44" fill="#1F1C1A"/><circle cx="190" cy="374" r="25" fill="#E8E2D6"/><g fill="#B8B1A5"><circle cx="205.0" cy="374.0" r="3.5"/><circle cx="194.6" cy="388.3" r="3.5"/><circle cx="177.9" cy="382.8" r="3.5"/><circle cx="177.9" cy="365.2" r="3.5"/><circle cx="194.6" cy="359.7" r="3.5"/></g><circle cx="190" cy="374" r="7" fill="#8F897F"/></g><g class="roue"><circle cx="720" cy="374" r="44" fill="#1F1C1A"/><circle cx="720" cy="374" r="25" fill="#E8E2D6"/><g fill="#B8B1A5"><circle cx="735.0" cy="374.0" r="3.5"/><circle cx="724.6" cy="388.3" r="3.5"/><circle cx="707.9" cy="382.8" r="3.5"/><circle cx="707.9" cy="365.2" r="3.5"/><circle cx="724.6" cy="359.7" r="3.5"/></g><circle cx="720" cy="374" r="7" fill="#8F897F"/></g>
+<g class="interieur">
+<rect x="148" y="122" width="414" height="116" fill="#F8F4EB"/>
+<g stroke="#ECE5D8" stroke-width="2"><path d="M164 126V230"/><path d="M178 126V230"/><path d="M192 126V230"/><path d="M206 126V230"/><path d="M220 126V230"/><path d="M234 126V230"/><path d="M248 126V230"/><path d="M262 126V230"/><path d="M276 126V230"/><path d="M290 126V230"/><path d="M304 126V230"/><path d="M318 126V230"/><path d="M332 126V230"/><path d="M346 126V230"/><path d="M360 126V230"/><path d="M374 126V230"/><path d="M388 126V230"/><path d="M402 126V230"/><path d="M416 126V230"/><path d="M430 126V230"/><path d="M444 126V230"/><path d="M458 126V230"/><path d="M472 126V230"/><path d="M486 126V230"/><path d="M500 126V230"/><path d="M514 126V230"/><path d="M528 126V230"/><path d="M542 126V230"/><path d="M556 126V230"/></g>
+<path d="M250 122v18M460 122v18" stroke="#8F897F" stroke-width="2"/><circle class="lampe" cx="250" cy="144" r="6" fill="#FFE2A0"/><circle class="lampe" cx="460" cy="144" r="6" fill="#FFE2A0"/>
+<rect x="150" y="186" width="410" height="7" fill="#C99A62"/>
+<g fill="#3F5B3A"><rect x="170" y="146" width="15" height="40" rx="4"/><rect x="174.5" y="132" width="6" height="16" rx="2"/></g><g fill="#6E1A24"><rect x="214" y="146" width="15" height="40" rx="4"/><rect x="218.5" y="132" width="6" height="16" rx="2"/></g><g fill="#D9C27A"><rect x="258" y="146" width="15" height="40" rx="4"/><rect x="262.5" y="132" width="6" height="16" rx="2"/></g><g fill="#2F3D2C"><rect x="302" y="146" width="15" height="40" rx="4"/><rect x="306.5" y="132" width="6" height="16" rx="2"/></g><g fill="#8A0A14"><rect x="346" y="146" width="15" height="40" rx="4"/><rect x="350.5" y="132" width="6" height="16" rx="2"/></g><g fill="#D9C27A"><rect x="390" y="146" width="15" height="40" rx="4"/><rect x="394.5" y="132" width="6" height="16" rx="2"/></g><g fill="#3F5B3A"><rect x="434" y="146" width="15" height="40" rx="4"/><rect x="438.5" y="132" width="6" height="16" rx="2"/></g><g fill="#6E1A24"><rect x="478" y="146" width="15" height="40" rx="4"/><rect x="482.5" y="132" width="6" height="16" rx="2"/></g><g fill="#E2C98F"><rect x="522" y="146" width="15" height="40" rx="4"/><rect x="526.5" y="132" width="6" height="16" rx="2"/></g>
+<text x="355" y="222" text-anchor="middle" class="interieur-texte">Bar · Cave · Nomade</text>
+</g>
+<g class="comptoir"><rect x="132" y="232" width="446" height="14" rx="3" fill="#C99A62"/><rect x="132" y="244" width="446" height="7" fill="#A87A48"/>
+<path d="M226 206c-6 0-8 10-8 14 0 6 4 8 8 8s8-2 8-8c0-4-2-14-8-14zM226 228v4M220 232h12" fill="none" stroke="#8C877F" stroke-width="2"/>
+<path d="M484 206c-6 0-8 10-8 14 0 6 4 8 8 8s8-2 8-8c0-4-2-14-8-14zM484 228v4M478 232h12" fill="none" stroke="#8C877F" stroke-width="2"/>
+<g><path d="M532 232c-4-10-4-16 2-20h10c6 4 6 10 2 20z" fill="#D7C3A2"/><circle cx="534" cy="206" r="7" fill="#E98A97"/><circle cx="546" cy="200" r="6" fill="#F2B5BE"/><circle cx="540" cy="212" r="5" fill="#E98A97"/><circle cx="528" cy="198" r="3" fill="#fff"/><circle cx="552" cy="210" r="3" fill="#fff"/></g></g>
+<g class="volet"><rect x="146" y="120" width="418" height="120" rx="5" fill="#F1ECE2" stroke="#D2CABC" stroke-width="3"/><g stroke="#E0D9CC" stroke-width="3"><path d="M156 134H554"/><path d="M156 146H554"/><path d="M156 158H554"/><path d="M156 170H554"/><path d="M156 182H554"/><path d="M156 194H554"/><path d="M156 206H554"/><path d="M156 218H554"/><path d="M156 230H554"/></g><image href="/assets/images/logo-tanine.png" x="275" y="146" width="160" height="78"/></g>
+<g class="auvent">
+<path d="M146 126h418l42-114H104z" fill="#EFE9DE" stroke="#D2CABC" stroke-width="3"/>
+<path d="M160 116h390l34-92H126z" fill="#262B28"/>
+<g class="craie" stroke="#ECE8DF" stroke-width="4" stroke-linecap="round" opacity=".75"><path d="M186 40H330"/><path d="M186 56H292"/><path d="M186 72H312"/><path d="M186 88H270"/><path d="M186 104H300"/><path d="M378 40H520"/><path d="M378 56H500"/><path d="M378 72H532"/><path d="M378 88H470"/></g>
+<path d="M142 236L108 18M568 236l34-218" stroke="#8F897F" stroke-width="3"/>
+<g class="guirlande"><path d="M104 16q251 92 502 0" fill="none" stroke="#3A3430" stroke-width="2"/><g class="ampoule"><circle class="halo" cx="154.2" cy="31.3" r="16"/><circle class="bulbe" cx="154.2" cy="31.3" r="6"/></g><g class="ampoule"><circle class="halo" cx="204.4" cy="37.7" r="16"/><circle class="bulbe" cx="204.4" cy="37.7" r="6"/></g><g class="ampoule"><circle class="halo" cx="254.6" cy="42.3" r="16"/><circle class="bulbe" cx="254.6" cy="42.3" r="6"/></g><g class="ampoule"><circle class="halo" cx="304.8" cy="45.1" r="16"/><circle class="bulbe" cx="304.8" cy="45.1" r="6"/></g><g class="ampoule"><circle class="halo" cx="355.0" cy="46.0" r="16"/><circle class="bulbe" cx="355.0" cy="46.0" r="6"/></g><g class="ampoule"><circle class="halo" cx="405.2" cy="45.1" r="16"/><circle class="bulbe" cx="405.2" cy="45.1" r="6"/></g><g class="ampoule"><circle class="halo" cx="455.4" cy="42.3" r="16"/><circle class="bulbe" cx="455.4" cy="42.3" r="6"/></g><g class="ampoule"><circle class="halo" cx="505.6" cy="37.7" r="16"/><circle class="bulbe" cx="505.6" cy="37.7" r="6"/></g><g class="ampoule"><circle class="halo" cx="555.8" cy="31.3" r="16"/><circle class="bulbe" cx="555.8" cy="31.3" r="6"/></g></g>
+</g>
+</svg></div>
+    <div class="ardoise" id="ardoise">
+      <h3 class="ardoise-titre">Les formules</h3>
+      <ul class="ardoise-liste">
+        <li class="ardoise-formule">
+          <a href="/contact?formule=bar-a-vins#devis" data-libelle="Contact">
+            <span class="af-nom">Bar à vins</span>
+            <span class="af-prix" data-prix><small>dès</small> 15 € <small>par personne</small></span>
+            <span class="af-details">6 à 60 invités · 2 à 6 vins · 30 min à 3 h</span>
+            <span class="af-phrase masque-ecran-bas">Vous recevez, je tiens le bar et j&#39;anime.</span>
+            <span class="af-lien">Demander ce devis<span aria-hidden="true"> →</span></span>
+          </a>
+        </li><li class="ardoise-formule">
+          <a href="/contact?formule=degustation#devis" data-libelle="Contact">
+            <span class="af-nom">Dégustation</span>
+            <span class="af-prix" data-prix><small>dès</small> 350 € <small>jusqu&#39;à 12 personnes</small></span>
+            <span class="af-details">6 à 12 personnes · 4 à 6 vins · 2 h</span>
+            <span class="af-phrase masque-ecran-bas">Un petit groupe autour d&#39;une table, un thème.</span>
+            <span class="af-lien">Demander ce devis<span aria-hidden="true"> →</span></span>
+          </a>
+        </li><li class="ardoise-formule">
+          <a href="/contact?formule=grand-banquet#devis" data-libelle="Contact">
+            <span class="af-nom">Grand banquet</span>
+            <span class="af-prix" data-prix><small>dès</small> 30 € <small>par personne</small></span>
+            <span class="af-details">8 à 40 personnes · 4 vins · 1 h</span>
+            <span class="af-phrase masque-ecran-bas">Le jeu d&#39;équipe autour du vin.</span>
+            <span class="af-lien">Demander ce devis<span aria-hidden="true"> →</span></span>
+          </a>
+        </li>
+      </ul>
+      <p class="ardoise-note">Déplacement, verrerie, mise en place et rangement compris. Tarifs particuliers ; entreprises sur devis.</p>
+    </div>
+  </div>
+</section>
+<section class="pourqui" id="pour-qui">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Chez vous, ou pour votre équipe</h2>
+    <div class="pourqui-grille">
+      <article class="pq-carte">
+        <figure class="media pq-media" data-fx="zoom" style="--cadrage:53% 20%">
+  <picture>
+    <img src="/assets/images/soiree-rires-1600.webp" srcset="/assets/images/soiree-rires-1024.webp 1024w, /assets/images/soiree-rires-1168.webp 1168w, /assets/images/soiree-rires-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="Pour les particuliers" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="pq-texte">
+          <h3>Pour les particuliers</h3>
+          <p>Anniversaires, mariages, EVJF et EVG, crémaillères, repas de fête, retrouvailles en famille.</p>
+          <a href="/particuliers" class="lien-fleche" data-libelle="Particuliers">Organiser ma fête</a>
+        </div>
+      </article>
+      <article class="pq-carte">
+        <figure class="media pq-media" data-fx="zoom" style="--cadrage:54% 40%">
+  <picture>
+    <img src="/assets/images/table-dessus-1600.webp" srcset="/assets/images/table-dessus-1024.webp 1024w, /assets/images/table-dessus-1168.webp 1168w, /assets/images/table-dessus-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="Pour les entreprises" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="pq-texte">
+          <h3>Pour les entreprises</h3>
+          <p>Séminaires, team building, afterworks, inaugurations, soirées clients, lancements de produits.</p>
+          <a href="/professionnels" class="lien-fleche" data-libelle="Professionnels">Organiser un événement pro</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="clemence" id="clemence">
+  <div class="conteneur clemence-grille">
+    <figure class="media clemence-media" data-anime="rideau" style="--cadrage:70% 35%">
+  <picture>
+    <img src="/assets/images/clemence-1320.webp" srcset="/assets/images/clemence-640.webp 640w, /assets/images/clemence-960.webp 960w, /assets/images/clemence-1320.webp 1320w" sizes="(max-width: 760px) 100vw, 40vw" alt="Clémence Pinna, sommelière, souriante derrière le comptoir de Michel" width="1320" height="1650" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <h2 data-anime="lignes">Clémence Pinna, sommelière</h2>
+      <p data-anime="mots">Avant de prendre la route avec Michel, Clémence a appris le vin sous toutes ses coutures. Aujourd&#39;hui, elle sélectionne, conseille, livre, sert et anime, pour que chacun reparte avec l&#39;envie d&#39;en savoir plus.</p>
+      <div class="parcours">
+        <svg class="parcours-trait" viewBox="0 0 4 100" preserveAspectRatio="none" data-fx="trace" aria-hidden="true"><path d="M2 0V100" data-fx-trait/></svg>
+        <ol data-anime="cascade">
+          <li><strong>Université du Vin de Suze-la-Rousse</strong><span>Le diplôme de sommelière.</span></li><li><strong>Les vignes et les chais</strong><span>Le vin, côté vigneron.</span></li><li><strong>Les routes des vins de France</strong><span>À la rencontre des domaines.</span></li><li><strong>Maison Pic, Valence</strong><span>Le conseil aux clients.</span></li><li><strong>Tanine, avec Michel</strong><span>La sommellerie qui vient à vous.</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="avis" id="avis">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Ce qu&#39;en disent les invités</h2>
+    <ul class="avis-liste" data-anime="cascade">
+      <li><figure><blockquote><p>«&nbsp;Je ne pensais pas qu&#39;un jour j&#39;aimerais le vin rouge. Clémence m&#39;a fait voyager, j&#39;ai hâte de continuer l&#39;initiation.&nbsp;»</p></blockquote><figcaption><strong>Florence</strong>, Petit-Quevilly</figcaption></figure></li><li><figure><blockquote><p>«&nbsp;J&#39;ai aimé son partage, sa passion et sa simplicité dans les explications pour une novice du vin comme moi.&nbsp;»</p></blockquote><figcaption><strong>Krystel</strong>, Sommery</figcaption></figure></li><li><figure><blockquote><p>«&nbsp;Nous avons fait de très belles découvertes. Clémence nous a embarqué dans les vignes avec passion et professionnalisme.&nbsp;»</p></blockquote><figcaption><strong>Sophie</strong>, Mont-Saint-Aignan</figcaption></figure></li>
+    </ul>
+    <div class="partenaires">
+      <h3>Entreprises partenaires</h3>
+      <ul data-anime="cascade">
+        <li><img src="/assets/images/logo-esa-640.webp" alt="ESA, École Supérieure d&#39;Assurances" loading="lazy" width="320" height="200"></li><li><img src="/assets/images/logo-atelier-lunettes-640.webp" alt="L&#39;Atelier aux lunettes" loading="lazy" width="320" height="200"></li><li><img src="/assets/images/logo-honeywell-640.webp" alt="Honeywell Technologies" loading="lazy" width="320" height="200"></li><li><img src="/assets/images/logo-banque-postale-640.webp" alt="La Banque Postale" loading="lazy" width="320" height="200"></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="route" id="route">
+  <figure class="media route-fond" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/pays-de-caux-mobile-640.webp 640w, /assets/images/grok/pays-de-caux-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/pays-de-caux-1280.webp" srcset="/assets/images/grok/pays-de-caux-640.webp 640w, /assets/images/grok/pays-de-caux-1280.webp 1280w, /assets/images/grok/pays-de-caux-1920.webp 1920w, /assets/images/grok/pays-de-caux-2560.webp 2560w" sizes="100vw" alt="Où croiser Michel : campagne du pays de Caux au soleil couchant (illustration)" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur route-carte">
+    <div class="route-texte">
+      <h2 data-anime="lignes">Où croiser Michel</h2>
+      <p>Tanine est installée dans le secteur d&#39;Auffay, en Seine-Maritime. Michel roule vers Dieppe, Rouen, Tôtes, Yvetot, Neufchâtel-en-Bray et leurs environs, partout en Normandie, et jusqu&#39;en Île-de-France.</p>
+      <div class="route-colonnes">
+        <div>
+          <h3>Sur les marchés</h3>
+          <ul class="marches">
+            <li><span>Le vendredi après-midi</span><strong>La Bouille</strong></li>
+            <li><span>Le dimanche</span><strong>Sotteville-lès-Rouen</strong></li>
+          </ul>
+          <p class="note"><a href="https://www.instagram.com/tanine_clemencepinna/" target="_blank" rel="noopener">Dates et horaires du moment sur Instagram.</a></p>
+        </div>
+        <div>
+          <h3>Dernièrement</h3>
+          <ul class="dates">
+            <li><span class="date-etat">Passé</span><span class="date-jour">Jeudi 26 novembre</span><span>La Sainte Trinité, pain, vin et fromage, au Bar Bickett à Rouen</span></li>
+            <li><span class="date-etat">Passé</span><span class="date-jour">Vendredi 18 septembre</span><span>Inauguration du Tanine Truck au Château de Roumare</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="cadeau" id="carte-cadeau">
+  <div class="conteneur cadeau-grille">
+    <div class="cadeau-visuel" data-visuel><div class="carte-cadeau">
+  <svg class="cc-trace" viewBox="0 0 400 252" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 190C80 120 150 230 230 160S360 70 420 110" fill="none" stroke="#FAF6EF" stroke-width="3"/></svg>
+  <span class="cc-haut">Carte cadeau</span>
+  <span class="cc-montant" data-cc-montant>60 €</span>
+  <span class="cc-noms"><span data-cc-pour></span><span data-cc-de></span></span>
+  <img class="cc-logo" src="/assets/images/logo-tanine.png" alt="Tanine" width="640" height="312" loading="lazy">
+</div></div>
+    <div>
+      <h2 data-anime="lignes">Offrir un moment autour du vin</h2>
+      <p data-anime>Une carte cadeau du montant de votre choix, envoyée par e-mail : pour un cours de dégustation, un événement ou des vins de la cave.</p>
+      <p data-anime><a href="/carte-cadeau" class="bouton" data-libelle="Carte cadeau">Composer une carte cadeau</a></p>
+    </div>
+  </div>
+</section>
+<section class="fin" id="fin">
+  <div class="conteneur fin-grille">
+    <div class="fin-verre" aria-hidden="true">
+      <div class="logo-verre logo-verre--clair">
+        <img class="logo-verre-trait" src="/assets/images/logo-tanine-clair.png" alt="" width="640" height="312" loading="lazy">
+        <span class="logo-verre-vin" data-effet="verre"></span><span class="logo-verre-coeur"></span>
+      </div>
+    </div>
+    <div class="fin-texte">
+      <h2 data-anime="lignes">Racontez-moi votre événement</h2>
+      <p data-anime>Une date, un lieu, un nombre d&#39;invités : je vous réponds sous 24 à 48 h avec une proposition.</p>
+      <p class="fin-actions" data-anime>
+        <a href="/contact#devis" class="bouton bouton--clair" data-libelle="Contact">Demander un devis</a>
+        <a class="bouton bouton--contour" href="tel:+33745246624">07 45 24 66 24</a>
+      </p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-tanine-clair.png" alt="Tanine" width="640" height="312" loading="lazy">
+      <p>Sommellerie nomade : vins d&#39;artisans, dégustations et bar à vins mobile, avec Michel.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p><a href="tel:+33745246624">07 45 24 66 24</a><br><a href="mailto:contact@tanine.fr">contact@tanine.fr</a><br>Secteur d&#39;Auffay, Seine-Maritime<br>Normandie et Île-de-France</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/particuliers" data-libelle="Particuliers">Particuliers</a></li><li><a href="/professionnels" data-libelle="Professionnels">Professionnels</a></li><li><a href="/carte-cadeau" data-libelle="Carte cadeau">Carte cadeau</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Michel</p>
+      <ul>
+        <li><a href="https://www.instagram.com/tanine_clemencepinna/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.linkedin.com/in/cl%C3%A9mence-pinna-3535662a1/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p class="pied-evin">L&#39;abus d&#39;alcool est dangereux pour la santé, à consommer avec modération.</p>
+    <p>Mentions légales et politique de confidentialité : à compléter · Photos : Marion Berdah · Maquette de démonstration : formulaires et commandes simulés, rien n&#39;est envoyé.</p>
+    <p>© 2026 Tanine</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33745246624">Appeler</a>
+  <a class="bouton" href="/contact#devis" data-libelle="Contact">Demander un devis</a>
+</div>
+</body>
+</html>

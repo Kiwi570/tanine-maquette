@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Tanine",
+  "url": "https://tanine-maquette.vercel.app/",
+  "telephone": "+33745246624",
+  "email": "contact@tanine.fr",
+  "founder": { "@type": "Person", "name": "Clémence Pinna", "jobTitle": "Sommelière" },
+  "areaServed": ["Normandie", "Île-de-France"],
+  "address": { "@type": "PostalAddress", "addressLocality": "Auffay", "addressRegion": "Normandie", "addressCountry": "FR" },
+  "description": "Sommellerie nomade en Normandie : bar à vins mobile avec Michel, camion vintage, dégustations et animations œnologiques pour les particuliers et les entreprises.",
+  "sameAs": ["https://www.instagram.com/tanine_clemencepinna/"]
+}

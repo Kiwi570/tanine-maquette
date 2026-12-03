@@ -1,0 +1,264 @@
+[
+  {
+    "source": "recu/logo-sombre.png",
+    "nom": "logo",
+    "role": "logo",
+    "alt": "Tanine",
+    "beaute": null
+  },
+  {
+    "source": "recu/degustation-vin-normandie-comptoir.jpg",
+    "nom": "michel-comptoir",
+    "role": "ouverture",
+    "alt": "Michel, le camion de Tanine, volet levé : ardoise à la craie, bouteilles d'artisans et comptoir en bois",
+    "beaute": 4,
+    "ratio": "4:5",
+    "mobile": "4:5",
+    "cadrage": [
+      45,
+      42
+    ],
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1500
+    ]
+  },
+  {
+    "source": "recu/degustation-vin-blanc-normandie.jpg",
+    "nom": "verre-roses",
+    "role": "galerie",
+    "alt": "Un verre de vin blanc et un bouquet de roses sur le comptoir de Michel",
+    "beaute": 4,
+    "ratio": "4:5"
+  },
+  {
+    "source": "recu/degustation-animation-vin-normandie.jpg",
+    "nom": "clemence",
+    "role": "portrait",
+    "alt": "Clémence Pinna, sommelière, souriante derrière le comptoir de Michel",
+    "beaute": 4,
+    "ratio": "4:5",
+    "cadrage": [
+      70,
+      38
+    ],
+    "largeurs": [
+      640,
+      960,
+      1320
+    ]
+  },
+  {
+    "source": "recu/degustation-vin-normandie-pres.jpg",
+    "nom": "bouquet-michel",
+    "role": "galerie",
+    "alt": "Bouquet de roses et de gypsophile devant Michel, ardoise des vins en arrière-plan",
+    "beaute": 4,
+    "ratio": "4:5"
+  },
+  {
+    "source": "recu/soiree-degustation-vins-domicile.jpg",
+    "nom": "soiree-rires",
+    "role": "galerie",
+    "alt": "Deux invités rient, verre à la main, pendant une soirée de dégustation",
+    "beaute": 4,
+    "ratio": "4:5",
+    "cadrage": [
+      53,
+      22
+    ]
+  },
+  {
+    "source": "recu/soiree-degustation-vins-domicile-2.jpg",
+    "nom": "soiree-fiches",
+    "role": "galerie",
+    "alt": "Trois invités lisent les fiches de dégustation pendant une soirée",
+    "beaute": 4,
+    "ratio": "4:5"
+  },
+  {
+    "source": "recu/femme-goutant-vin-lors.jpg",
+    "nom": "degustation-goute",
+    "role": "galerie",
+    "alt": "Une invitée goûte un vin blanc pendant une dégustation",
+    "beaute": 4,
+    "ratio": "4:5",
+    "cadrage": [
+      70,
+      30
+    ]
+  },
+  {
+    "source": "recu/degustation-vin-normandie.jpg",
+    "nom": "bar-verres",
+    "role": "galerie",
+    "alt": "Des dizaines de verres prêts pour une dégustation dans un bar",
+    "beaute": 4,
+    "ratio": "4:5"
+  },
+  {
+    "source": "recu/faites-evenement-vrai-moment.jpg",
+    "nom": "table-dessus",
+    "role": "galerie",
+    "alt": "Table ronde vue de haut : verres, bouquet et planche de fromages, chaises vert d'eau",
+    "beaute": 4,
+    "ratio": "4:5"
+  },
+  {
+    "source": "recu/presenter-nouveau-produit-pendant.jpg",
+    "nom": "terrasse-pro",
+    "role": "galerie",
+    "alt": "Événement d'entreprise en terrasse, invités attablés",
+    "beaute": 3,
+    "ratio": "4:3"
+  },
+  {
+    "source": "recu/degustation-vin-normandie-lors.jpg",
+    "nom": "verre-comptoir",
+    "role": "galerie",
+    "alt": "Verre de vin blanc sur le comptoir de Michel, roses posées à côté",
+    "beaute": 3,
+    "ratio": "4:5"
+  },
+  {
+    "source": "recu/degustation-vin-normandie-professionnels.jpg",
+    "nom": "tente-pro",
+    "role": "vignette",
+    "alt": "Table vert d'eau et bouteille sous une tente lors d'un événement",
+    "beaute": 3,
+    "ratio": "4:5"
+  },
+  {
+    "source": "recu/degustation-vin-normandie-particuliers.jpg",
+    "nom": "champagne-maison",
+    "role": "vignette",
+    "alt": "Ouverture d'une bouteille de champagne lors d'une soirée à domicile",
+    "beaute": 3,
+    "ratio": "4:5"
+  },
+  {
+    "source": "recu/degustation-animation-vin-normandie-2.jpg",
+    "nom": "bouteilles-guirlande",
+    "role": "vignette",
+    "alt": "Bouteilles d'artisans et verres sous une guirlande lumineuse",
+    "beaute": 3,
+    "ratio": "4:5"
+  },
+  {
+    "source": "recu/logo-esa-ecole-superieure.png",
+    "nom": "logo-esa",
+    "role": "logo-client",
+    "alt": "ESA, École Supérieure d'Assurances",
+    "beaute": 3
+  },
+  {
+    "source": "recu/logo-atelier-lunettes-dessin.png",
+    "nom": "logo-atelier-lunettes",
+    "role": "logo-client",
+    "alt": "L'Atelier aux lunettes",
+    "beaute": 3
+  },
+  {
+    "source": "recu/logo-honeywell-technologies-rouge.png",
+    "nom": "logo-honeywell",
+    "role": "logo-client",
+    "alt": "Honeywell Technologies",
+    "beaute": 3
+  },
+  {
+    "source": "recu/logo-banque-postale-fond.png",
+    "nom": "logo-banque-postale",
+    "role": "logo-client",
+    "alt": "La Banque Postale",
+    "beaute": 3
+  },
+  {
+    "source": "recu/grok/particuliers-ouverture.jpg",
+    "nom": "grok/particuliers-ouverture",
+    "role": "ouverture",
+    "alt": "Longue table de fête dressée dans un verger au coucher du soleil",
+    "page": "particuliers",
+    "emplacement": "ouverture, bandeau panoramique sous le grand titre",
+    "priorite": "Indispensable",
+    "consigne_scene": "A long festive table set outdoors in a Normandy apple orchard at golden hour: white linen, pale mint-green bistro chairs, small glass vases of pink roses and gypsophila, clear stemmed wine glasses, a jute runner, warm string-light bulbs hanging between the apple trees, a few guests far in the background as soft blurred silhouettes with no visible faces, wide cinematic composition with calm empty sky in the upper third.",
+    "ratio": "21:9",
+    "mobile": "9:16",
+    "zone_texte": "haut",
+    "beaute": 5,
+    "source_mobile": "recu/grok/particuliers-ouverture-mobile.jpg"
+  },
+  {
+    "source": "recu/grok/pro-ouverture.jpg",
+    "nom": "grok/pro-ouverture",
+    "role": "ouverture",
+    "alt": "Réception d'entreprise à la tombée du jour dans la cour d'un manoir",
+    "page": "professionnels",
+    "emplacement": "ouverture plein cadre, texte à gauche",
+    "priorite": "Indispensable",
+    "consigne_scene": "An after-work reception at dusk in the gravel courtyard of an old Normandy stone manor house: tall standing tables with white tablecloths, wine glasses catching the light, warm string lights overhead, a dozen guests in smart casual clothes seen from behind or as blurred silhouettes, no visible faces, no logos, calm darker area on the left third of the frame for a title.",
+    "ratio": "16:9",
+    "mobile": "9:16",
+    "zone_texte": "gauche",
+    "beaute": 4,
+    "source_mobile": "recu/grok/pro-ouverture-mobile.jpg"
+  },
+  {
+    "source": "recu/grok/pays-de-caux.jpg",
+    "nom": "grok/pays-de-caux",
+    "role": "section-fond",
+    "alt": "Campagne du pays de Caux au soleil couchant : vergers, haies et chemin",
+    "page": "accueil",
+    "emplacement": "fond de la section « Où croiser Michel »",
+    "priorite": "Indispensable",
+    "consigne_scene": "Wide view of the upper Normandy countryside at golden hour: rolling green meadows, a quiet country lane lined with hedgerows, old apple orchards, a half-timbered barn far away, soft warm haze, big calm sky in the upper half, no vehicles, no people, no signs.",
+    "ratio": "16:9",
+    "mobile": "9:16",
+    "zone_texte": "haut",
+    "beaute": 5,
+    "source_mobile": "recu/grok/pays-de-caux-mobile.jpg"
+  },
+  {
+    "source": "recu/grok/vin-d-honneur.jpg",
+    "nom": "grok/vin-d-honneur",
+    "role": "galerie",
+    "alt": "Vin d'honneur en plein air : coupes de champagne sur une table vert d'eau",
+    "page": "particuliers",
+    "emplacement": "section Mariages, grande carte",
+    "priorite": "Conseillée",
+    "consigne_scene": "Close-up of an outdoor wedding vin d'honneur in a garden: a pale mint-green table with a row of champagne coupes and stemmed glasses, a white flower garland, a bowl of cherries, soft golden afternoon backlight and bokeh of greenery, no people, no hands, no bottles with labels.",
+    "ratio": "4:3",
+    "beaute": 5
+  },
+  {
+    "source": "recu/grok/grand-banquet.jpg",
+    "nom": "grok/grand-banquet",
+    "role": "galerie",
+    "alt": "Quatre verres numérotés, fiches de score et crayons sur une nappe noire",
+    "page": "professionnels",
+    "emplacement": "section Grand banquet, grande carte",
+    "priorite": "Conseillée",
+    "consigne_scene": "Top-down view of a team tasting game set on a black tablecloth: four stemmed wine glasses in a row, each with a small blank kraft paper tag beside it, small blank score cards, wooden pencils, a jute runner and a small wooden board with cheese cubes, warm side light, no hands, no people, no labels.",
+    "ratio": "4:3",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/404.jpg",
+    "nom": "grok/404",
+    "role": "404",
+    "alt": "Un verre vide sur un comptoir en bois, guirlande floue au crépuscule",
+    "page": "404",
+    "emplacement": "ouverture de la page 404",
+    "priorite": "Indispensable",
+    "consigne_scene": "A single empty stemmed wine glass standing alone on a light oak counter at dusk, a blurred warm string light in the background, a single pink rose petal fallen next to the glass, soft gentle humour, lots of calm empty space on the left half.",
+    "ratio": "16:9",
+    "mobile": "4:5",
+    "zone_texte": "gauche",
+    "beaute": 4,
+    "cadrage": [
+      64,
+      55
+    ]
+  }
+]

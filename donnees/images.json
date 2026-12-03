@@ -1,0 +1,1815 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo-sombre.png",
+    "role": "logo",
+    "alt": "Tanine",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "7b29660cb376eb74",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 4166,
+      "logo-480.webp": 8892
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Tanine\", sizes: '240px' })"
+  },
+  "michel-comptoir": {
+    "nom": "michel-comptoir",
+    "source": "recu/degustation-vin-normandie-comptoir.jpg",
+    "role": "ouverture",
+    "alt": "Michel, le camion de Tanine, volet levé : ardoise à la craie, bouteilles d'artisans et comptoir en bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d65bb1cec2cdddf8",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1500
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "45% 42%"
+    },
+    "cadrage": "45% 45%",
+    "sujet": {
+      "x": 13.2,
+      "y": 4.7,
+      "l": 63.2,
+      "h": 69
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "michel-comptoir-640.webp",
+      "michel-comptoir-960.webp",
+      "michel-comptoir-1280.webp",
+      "michel-comptoir-1500.webp",
+      "michel-comptoir-mobile-640.webp",
+      "michel-comptoir-mobile-1080.webp"
+    ],
+    "poids": {
+      "michel-comptoir-640.webp": 57324,
+      "michel-comptoir-960.webp": 98932,
+      "michel-comptoir-1280.webp": 144600,
+      "michel-comptoir-1500.webp": 176040,
+      "michel-comptoir-mobile-640.webp": 57688,
+      "michel-comptoir-mobile-1080.webp": 118188
+    },
+    "media": "c.media({ nom: 'michel-comptoir', alt: \"Michel, le camion de Tanine, volet levé : ardoise à la craie, bouteilles d'artisans et comptoir en bois\", cadrage: '45% 45%', cadrageMobile: '45% 42%', sizes: '100vw', priorite: true })"
+  },
+  "verre-roses": {
+    "nom": "verre-roses",
+    "source": "recu/degustation-vin-blanc-normandie.jpg",
+    "role": "galerie",
+    "alt": "Un verre de vin blanc et un bouquet de roses sur le comptoir de Michel",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "14b6b34dae5ecd0c",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 47%",
+    "sujet": {
+      "x": 25.7,
+      "y": 11.3,
+      "l": 68.4,
+      "h": 76.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1717
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "verre-roses-1024.webp",
+      "verre-roses-1168.webp",
+      "verre-roses-1600.webp"
+    ],
+    "poids": {
+      "verre-roses-1024.webp": 116514,
+      "verre-roses-1168.webp": 138752,
+      "verre-roses-1600.webp": 195516
+    },
+    "media": "c.media({ nom: 'verre-roses', alt: \"Un verre de vin blanc et un bouquet de roses sur le comptoir de Michel\", cadrage: '53% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "clemence": {
+    "nom": "clemence",
+    "source": "recu/degustation-animation-vin-normandie.jpg",
+    "role": "portrait",
+    "alt": "Clémence Pinna, sommelière, souriante derrière le comptoir de Michel",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "eb02419a7443dca1",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1320
+    ],
+    "mobile": null,
+    "cadrage": "70% 38%",
+    "sujet": {
+      "x": 52.6,
+      "y": 18.1,
+      "l": 41.4,
+      "h": 43.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 14,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1686
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "clemence-640.webp",
+      "clemence-960.webp",
+      "clemence-1320.webp"
+    ],
+    "poids": {
+      "clemence-640.webp": 49012,
+      "clemence-960.webp": 96224,
+      "clemence-1320.webp": 157606
+    },
+    "media": "c.media({ nom: 'clemence', alt: \"Clémence Pinna, sommelière, souriante derrière le comptoir de Michel\", cadrage: '70% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "bouquet-michel": {
+    "nom": "bouquet-michel",
+    "source": "recu/degustation-vin-normandie-pres.jpg",
+    "role": "galerie",
+    "alt": "Bouquet de roses et de gypsophile devant Michel, ardoise des vins en arrière-plan",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "cb324b7ddcd8e682",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "47% 55%",
+    "sujet": {
+      "x": 13.3,
+      "y": 20.1,
+      "l": 71.9,
+      "h": 79.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 44,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1694
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "bouquet-michel-1024.webp",
+      "bouquet-michel-1168.webp",
+      "bouquet-michel-1600.webp"
+    ],
+    "poids": {
+      "bouquet-michel-1024.webp": 176156,
+      "bouquet-michel-1168.webp": 213250,
+      "bouquet-michel-1600.webp": 305612
+    },
+    "media": "c.media({ nom: 'bouquet-michel', alt: \"Bouquet de roses et de gypsophile devant Michel, ardoise des vins en arrière-plan\", cadrage: '47% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "soiree-rires": {
+    "nom": "soiree-rires",
+    "source": "recu/soiree-degustation-vins-domicile.jpg",
+    "role": "galerie",
+    "alt": "Deux invités rient, verre à la main, pendant une soirée de dégustation",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b5069947451ccf52",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 26%",
+    "sujet": {
+      "x": 24.6,
+      "y": 0,
+      "l": 57.4,
+      "h": 60.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.74,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,2 fois (source de 1333 px après recadrage)"
+    ],
+    "fichiers": [
+      "soiree-rires-1024.webp",
+      "soiree-rires-1168.webp",
+      "soiree-rires-1600.webp"
+    ],
+    "poids": {
+      "soiree-rires-1024.webp": 48946,
+      "soiree-rires-1168.webp": 59126,
+      "soiree-rires-1600.webp": 89276
+    },
+    "media": "c.media({ nom: 'soiree-rires', alt: \"Deux invités rient, verre à la main, pendant une soirée de dégustation\", cadrage: '53% 26%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "soiree-fiches": {
+    "nom": "soiree-fiches",
+    "source": "recu/soiree-degustation-vins-domicile-2.jpg",
+    "role": "galerie",
+    "alt": "Trois invités lisent les fiches de dégustation pendant une soirée",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1e5931a4695e3e1e",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "62% 32%",
+    "sujet": {
+      "x": 0,
+      "y": 3,
+      "l": 72.4,
+      "h": 97
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.52,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 314,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,2 fois (source de 1333 px après recadrage)"
+    ],
+    "fichiers": [
+      "soiree-fiches-1024.webp",
+      "soiree-fiches-1168.webp",
+      "soiree-fiches-1600.webp"
+    ],
+    "poids": {
+      "soiree-fiches-1024.webp": 87156,
+      "soiree-fiches-1168.webp": 105954,
+      "soiree-fiches-1600.webp": 152982
+    },
+    "media": "c.media({ nom: 'soiree-fiches', alt: \"Trois invités lisent les fiches de dégustation pendant une soirée\", cadrage: '62% 32%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "degustation-goute": {
+    "nom": "degustation-goute",
+    "source": "recu/femme-goutant-vin-lors.jpg",
+    "role": "galerie",
+    "alt": "Une invitée goûte un vin blanc pendant une dégustation",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a4dac719f254a880",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "70% 36%",
+    "sujet": {
+      "x": 43.5,
+      "y": 7.9,
+      "l": 56.5,
+      "h": 59.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,2 fois (source de 1333 px après recadrage)"
+    ],
+    "fichiers": [
+      "degustation-goute-1024.webp",
+      "degustation-goute-1168.webp",
+      "degustation-goute-1600.webp"
+    ],
+    "poids": {
+      "degustation-goute-1024.webp": 110466,
+      "degustation-goute-1168.webp": 134636,
+      "degustation-goute-1600.webp": 195420
+    },
+    "media": "c.media({ nom: 'degustation-goute', alt: \"Une invitée goûte un vin blanc pendant une dégustation\", cadrage: '70% 36%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "bar-verres": {
+    "nom": "bar-verres",
+    "source": "recu/degustation-vin-normandie.jpg",
+    "role": "galerie",
+    "alt": "Des dizaines de verres prêts pour une dégustation dans un bar",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e19e0b5f2ea54535",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "52% 29%",
+    "sujet": {
+      "x": 46.4,
+      "y": 24.1,
+      "l": 10.8,
+      "h": 11.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,2 fois (source de 1333 px après recadrage)"
+    ],
+    "fichiers": [
+      "bar-verres-1024.webp",
+      "bar-verres-1168.webp",
+      "bar-verres-1600.webp"
+    ],
+    "poids": {
+      "bar-verres-1024.webp": 162100,
+      "bar-verres-1168.webp": 196728,
+      "bar-verres-1600.webp": 278728
+    },
+    "media": "c.media({ nom: 'bar-verres', alt: \"Des dizaines de verres prêts pour une dégustation dans un bar\", cadrage: '52% 29%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "table-dessus": {
+    "nom": "table-dessus",
+    "source": "recu/faites-evenement-vrai-moment.jpg",
+    "role": "galerie",
+    "alt": "Table ronde vue de haut : verres, bouquet et planche de fromages, chaises vert d'eau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1bb5668367b617be",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "54% 39%",
+    "sujet": {
+      "x": 36.8,
+      "y": 9.4,
+      "l": 35.3,
+      "h": 61.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "table-dessus-1024.webp",
+      "table-dessus-1168.webp",
+      "table-dessus-1600.webp"
+    ],
+    "poids": {
+      "table-dessus-1024.webp": 265554,
+      "table-dessus-1168.webp": 269388,
+      "table-dessus-1600.webp": 313132
+    },
+    "media": "c.media({ nom: 'table-dessus', alt: \"Table ronde vue de haut : verres, bouquet et planche de fromages, chaises vert d'eau\", cadrage: '54% 39%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "terrasse-pro": {
+    "nom": "terrasse-pro",
+    "source": "recu/presenter-nouveau-produit-pendant.jpg",
+    "role": "galerie",
+    "alt": "Événement d'entreprise en terrasse, invités attablés",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "dfdc82db7b3237fa",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "51% 50%",
+    "sujet": {
+      "x": 26.5,
+      "y": 32,
+      "l": 50,
+      "h": 36.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 258,
+      "width": 1500,
+      "height": 1125,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "terrasse-pro-1024.webp",
+      "terrasse-pro-1168.webp",
+      "terrasse-pro-1600.webp"
+    ],
+    "poids": {
+      "terrasse-pro-1024.webp": 75076,
+      "terrasse-pro-1168.webp": 90758,
+      "terrasse-pro-1600.webp": 135114
+    },
+    "media": "c.media({ nom: 'terrasse-pro', alt: \"Événement d'entreprise en terrasse, invités attablés\", cadrage: '51% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "verre-comptoir": {
+    "nom": "verre-comptoir",
+    "source": "recu/degustation-vin-normandie-lors.jpg",
+    "role": "galerie",
+    "alt": "Verre de vin blanc sur le comptoir de Michel, roses posées à côté",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d4c4a5b80bba6213",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "24% 21%",
+    "sujet": {
+      "x": 12.4,
+      "y": 10.5,
+      "l": 23.7,
+      "h": 24.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.34,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 1600,
+      "source": [
+        1324,
+        1600
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,25 fois (source de 1280 px après recadrage)"
+    ],
+    "fichiers": [
+      "verre-comptoir-1024.webp",
+      "verre-comptoir-1168.webp",
+      "verre-comptoir-1600.webp"
+    ],
+    "poids": {
+      "verre-comptoir-1024.webp": 92198,
+      "verre-comptoir-1168.webp": 111914,
+      "verre-comptoir-1600.webp": 160262
+    },
+    "media": "c.media({ nom: 'verre-comptoir', alt: \"Verre de vin blanc sur le comptoir de Michel, roses posées à côté\", cadrage: '24% 21%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "tente-pro": {
+    "nom": "tente-pro",
+    "source": "recu/degustation-vin-normandie-professionnels.jpg",
+    "role": "vignette",
+    "alt": "Table vert d'eau et bouteille sous une tente lors d'un événement",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4afe3ca8dce2dff5",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "63% 27%",
+    "sujet": {
+      "x": 43.9,
+      "y": 14.3,
+      "l": 38.6,
+      "h": 27
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.54,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 768,
+      "height": 960,
+      "source": [
+        768,
+        1024
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "768 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "tente-pro-640.webp",
+      "tente-pro-800.webp"
+    ],
+    "poids": {
+      "tente-pro-640.webp": 36028,
+      "tente-pro-800.webp": 45870
+    },
+    "media": "c.media({ nom: 'tente-pro', alt: \"Table vert d'eau et bouteille sous une tente lors d'un événement\", cadrage: '63% 27%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "champagne-maison": {
+    "nom": "champagne-maison",
+    "source": "recu/degustation-vin-normandie-particuliers.jpg",
+    "role": "vignette",
+    "alt": "Ouverture d'une bouteille de champagne lors d'une soirée à domicile",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "32e00c051ffc85c7",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "74% 39%",
+    "sujet": {
+      "x": 44.5,
+      "y": 16.3,
+      "l": 51.6,
+      "h": 83.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.5,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.47,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 64,
+      "width": 768,
+      "height": 960,
+      "source": [
+        768,
+        1024
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "768 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "champagne-maison-640.webp",
+      "champagne-maison-800.webp"
+    ],
+    "poids": {
+      "champagne-maison-640.webp": 53662,
+      "champagne-maison-800.webp": 70490
+    },
+    "media": "c.media({ nom: 'champagne-maison', alt: \"Ouverture d'une bouteille de champagne lors d'une soirée à domicile\", cadrage: '74% 39%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "bouteilles-guirlande": {
+    "nom": "bouteilles-guirlande",
+    "source": "recu/degustation-animation-vin-normandie-2.jpg",
+    "role": "vignette",
+    "alt": "Bouteilles d'artisans et verres sous une guirlande lumineuse",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b5002aa8a61cf20f",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "46% 46%",
+    "sujet": {
+      "x": 22.1,
+      "y": 20.4,
+      "l": 50,
+      "h": 50.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 768,
+      "height": 960,
+      "source": [
+        768,
+        1024
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "768 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "bouteilles-guirlande-640.webp",
+      "bouteilles-guirlande-800.webp"
+    ],
+    "poids": {
+      "bouteilles-guirlande-640.webp": 30726,
+      "bouteilles-guirlande-800.webp": 39690
+    },
+    "media": "c.media({ nom: 'bouteilles-guirlande', alt: \"Bouteilles d'artisans et verres sous une guirlande lumineuse\", cadrage: '46% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "logo-esa": {
+    "nom": "logo-esa",
+    "source": "recu/logo-esa-ecole-superieure.png",
+    "role": "logo-client",
+    "alt": "ESA, École Supérieure d'Assurances",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9900f13ee8f555d7",
+    "ratio": null,
+    "largeurs": [
+      640
+    ],
+    "mobile": null,
+    "cadrage": "49% 51%",
+    "sujet": {
+      "x": 13.1,
+      "y": 26.6,
+      "l": 77.4,
+      "h": 47.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.67,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 447,
+      "height": 447,
+      "source": [
+        447,
+        447
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280, 1920",
+      "447 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 447 px après recadrage)"
+    ],
+    "fichiers": [
+      "logo-esa-640.webp"
+    ],
+    "poids": {
+      "logo-esa-640.webp": 15862
+    },
+    "media": "c.media({ nom: 'logo-esa', alt: \"ESA, École Supérieure d'Assurances\", cadrage: '49% 51%', sizes: '100vw' })"
+  },
+  "logo-atelier-lunettes": {
+    "nom": "logo-atelier-lunettes",
+    "source": "recu/logo-atelier-lunettes-dessin.png",
+    "role": "logo-client",
+    "alt": "L'Atelier aux lunettes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c4f1cb97470313b2",
+    "ratio": null,
+    "largeurs": [
+      640
+    ],
+    "mobile": null,
+    "cadrage": "42% 50%",
+    "sujet": {
+      "x": 16.8,
+      "y": 33.1,
+      "l": 73.8,
+      "h": 66.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 666,
+      "height": 460,
+      "source": [
+        666,
+        460
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280, 1920",
+      "666 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "logo-atelier-lunettes-640.webp"
+    ],
+    "poids": {
+      "logo-atelier-lunettes-640.webp": 14292
+    },
+    "media": "c.media({ nom: 'logo-atelier-lunettes', alt: \"L'Atelier aux lunettes\", cadrage: '42% 50%', sizes: '100vw' })"
+  },
+  "logo-honeywell": {
+    "nom": "logo-honeywell",
+    "source": "recu/logo-honeywell-technologies-rouge.png",
+    "role": "logo-client",
+    "alt": "Honeywell Technologies",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "36e5c03c9091117b",
+    "ratio": null,
+    "largeurs": [
+      640
+    ],
+    "mobile": null,
+    "cadrage": "46% 49%",
+    "sujet": {
+      "x": 8,
+      "y": 37.6,
+      "l": 80.8,
+      "h": 31.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 1,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.93,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 738,
+      "height": 387,
+      "source": [
+        738,
+        387
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280, 1920",
+      "738 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "logo-honeywell-640.webp"
+    ],
+    "poids": {
+      "logo-honeywell-640.webp": 8286
+    },
+    "media": "c.media({ nom: 'logo-honeywell', alt: \"Honeywell Technologies\", cadrage: '46% 49%', sizes: '100vw' })"
+  },
+  "logo-banque-postale": {
+    "nom": "logo-banque-postale",
+    "source": "recu/logo-banque-postale-fond.png",
+    "role": "logo-client",
+    "alt": "La Banque Postale",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "cd94bc4877a044d3",
+    "ratio": null,
+    "largeurs": [
+      640
+    ],
+    "mobile": null,
+    "cadrage": "43% 42%",
+    "sujet": {
+      "x": 26.5,
+      "y": 13.2,
+      "l": 33.8,
+      "h": 55.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 447,
+      "height": 447,
+      "source": [
+        447,
+        447
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280, 1920",
+      "447 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 447 px après recadrage)"
+    ],
+    "fichiers": [
+      "logo-banque-postale-640.webp"
+    ],
+    "poids": {
+      "logo-banque-postale-640.webp": 18540
+    },
+    "media": "c.media({ nom: 'logo-banque-postale', alt: \"La Banque Postale\", cadrage: '43% 42%', sizes: '100vw' })"
+  },
+  "grok/particuliers-ouverture": {
+    "nom": "grok/particuliers-ouverture",
+    "source": "recu/grok/particuliers-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Longue table de fête dressée dans un verger au coucher du soleil",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "e2cdb0e471e41431",
+    "ratio": "21:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "47% 47%"
+    },
+    "cadrage": "47% 66%",
+    "sujet": {
+      "x": 0,
+      "y": 6.4,
+      "l": 100,
+      "h": 93.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 7,
+      "width": 1792,
+      "height": 768,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/particuliers-ouverture-640.webp",
+      "grok/particuliers-ouverture-1280.webp",
+      "grok/particuliers-ouverture-1920.webp",
+      "grok/particuliers-ouverture-mobile-640.webp",
+      "grok/particuliers-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/particuliers-ouverture-640.webp": 33784,
+      "grok/particuliers-ouverture-1280.webp": 87840,
+      "grok/particuliers-ouverture-1920.webp": 135184,
+      "grok/particuliers-ouverture-mobile-640.webp": 77396,
+      "grok/particuliers-ouverture-mobile-1080.webp": 136824
+    },
+    "media": "c.media({ nom: 'grok/particuliers-ouverture', alt: \"Longue table de fête dressée dans un verger au coucher du soleil\", cadrage: '47% 66%', cadrageMobile: '47% 47%', sizes: '100vw', priorite: true })"
+  },
+  "grok/pro-ouverture": {
+    "nom": "grok/pro-ouverture",
+    "source": "recu/grok/pro-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Réception d'entreprise à la tombée du jour dans la cour d'un manoir",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d60bcb0ba7353dee",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "52% 43%"
+    },
+    "cadrage": "51% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/pro-ouverture-640.webp",
+      "grok/pro-ouverture-1280.webp",
+      "grok/pro-ouverture-1920.webp",
+      "grok/pro-ouverture-mobile-640.webp",
+      "grok/pro-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/pro-ouverture-640.webp": 52872,
+      "grok/pro-ouverture-1280.webp": 147626,
+      "grok/pro-ouverture-1920.webp": 232656,
+      "grok/pro-ouverture-mobile-640.webp": 74322,
+      "grok/pro-ouverture-mobile-1080.webp": 137972
+    },
+    "media": "c.media({ nom: 'grok/pro-ouverture', alt: \"Réception d'entreprise à la tombée du jour dans la cour d'un manoir\", cadrage: '51% 42%', cadrageMobile: '52% 43%', sizes: '100vw', priorite: true })"
+  },
+  "grok/pays-de-caux": {
+    "nom": "grok/pays-de-caux",
+    "source": "recu/grok/pays-de-caux.jpg",
+    "role": "section-fond",
+    "alt": "Campagne du pays de Caux au soleil couchant : vergers, haies et chemin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "16a33ac9130b059a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 51%"
+    },
+    "cadrage": "45% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/pays-de-caux-640.webp",
+      "grok/pays-de-caux-1280.webp",
+      "grok/pays-de-caux-1920.webp",
+      "grok/pays-de-caux-2560.webp",
+      "grok/pays-de-caux-mobile-640.webp",
+      "grok/pays-de-caux-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/pays-de-caux-640.webp": 53020,
+      "grok/pays-de-caux-1280.webp": 152192,
+      "grok/pays-de-caux-1920.webp": 240268,
+      "grok/pays-de-caux-2560.webp": 268968,
+      "grok/pays-de-caux-mobile-640.webp": 112436,
+      "grok/pays-de-caux-mobile-1080.webp": 213356
+    },
+    "media": "c.media({ nom: 'grok/pays-de-caux', alt: \"Campagne du pays de Caux au soleil couchant : vergers, haies et chemin\", cadrage: '45% 47%', cadrageMobile: '50% 51%', sizes: '100vw' })"
+  },
+  "grok/vin-d-honneur": {
+    "nom": "grok/vin-d-honneur",
+    "source": "recu/grok/vin-d-honneur.jpg",
+    "role": "galerie",
+    "alt": "Vin d'honneur en plein air : coupes de champagne sur une table vert d'eau",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "7a0cc8fd56a4e89b",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 113,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/vin-d-honneur-1024.webp",
+      "grok/vin-d-honneur-1168.webp",
+      "grok/vin-d-honneur-1600.webp"
+    ],
+    "poids": {
+      "grok/vin-d-honneur-1024.webp": 77246,
+      "grok/vin-d-honneur-1168.webp": 91586,
+      "grok/vin-d-honneur-1600.webp": 128480
+    },
+    "media": "c.media({ nom: 'grok/vin-d-honneur', alt: \"Vin d'honneur en plein air : coupes de champagne sur une table vert d'eau\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "grok/grand-banquet": {
+    "nom": "grok/grand-banquet",
+    "source": "recu/grok/grand-banquet.jpg",
+    "role": "galerie",
+    "alt": "Quatre verres numérotés, fiches de score et crayons sur une nappe noire",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "0f765c2b3462bbb9",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "55% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 98.4,
+      "h": 81.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/grand-banquet-1024.webp",
+      "grok/grand-banquet-1168.webp",
+      "grok/grand-banquet-1600.webp"
+    ],
+    "poids": {
+      "grok/grand-banquet-1024.webp": 119450,
+      "grok/grand-banquet-1168.webp": 146910,
+      "grok/grand-banquet-1600.webp": 221048
+    },
+    "media": "c.media({ nom: 'grok/grand-banquet', alt: \"Quatre verres numérotés, fiches de score et crayons sur une nappe noire\", cadrage: '55% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "grok/404": {
+    "nom": "grok/404",
+    "source": "recu/grok/404.jpg",
+    "role": "404",
+    "alt": "Un verre vide sur un comptoir en bois, guirlande floue au crépuscule",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "6515a5406ad5c588",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 55%"
+    },
+    "cadrage": "64% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/404-640.webp",
+      "grok/404-1280.webp",
+      "grok/404-1920.webp",
+      "grok/404-mobile-640.webp",
+      "grok/404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/404-640.webp": 29092,
+      "grok/404-1280.webp": 76298,
+      "grok/404-1920.webp": 122600,
+      "grok/404-mobile-640.webp": 43030,
+      "grok/404-mobile-1080.webp": 78034
+    },
+    "media": "c.media({ nom: 'grok/404', alt: \"Un verre vide sur un comptoir en bois, guirlande floue au crépuscule\", cadrage: '64% 55%', cadrageMobile: '50% 55%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}

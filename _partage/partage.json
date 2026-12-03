@@ -1,0 +1,198 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "michel-comptoir-1280.webp",
+      "poids": 78996,
+      "sujet": {
+        "x": 679,
+        "y": 0,
+        "l": 379,
+        "h": 506
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 71,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "carte-cadeau",
+      "langue": "fr",
+      "fichier": "assets/partage/carte-cadeau-fr.jpg",
+      "gabarit": "droite",
+      "image": "verre-comptoir-1600.webp",
+      "poids": 71875,
+      "sujet": {
+        "x": 674,
+        "y": 51,
+        "l": 142,
+        "h": 187
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 66,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "clemence-1320.webp",
+      "poids": 71452,
+      "sujet": {
+        "x": 916,
+        "y": 88,
+        "l": 248,
+        "h": 326
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "particuliers",
+      "langue": "fr",
+      "fichier": "assets/partage/particuliers-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/particuliers-ouverture-1280.webp",
+      "poids": 67836,
+      "sujet": {
+        "x": 600,
+        "y": 40,
+        "l": 600,
+        "h": 590
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "professionnels",
+      "langue": "fr",
+      "fichier": "assets/partage/professionnels-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/pro-ouverture-1280.webp",
+      "poids": 98112,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 595
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 202,
+          "l": 480,
+          "h": 258
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

@@ -1,0 +1,3312 @@
+{
+ "dossier": "/Users/paul/Downloads/tanine-recu",
+ "date": "2026-12-03T14:51:24.895Z",
+ "detection": "Vision (macOS) + mesures sharp",
+ "planches": [
+  "planche.jpg",
+  "planche-2.jpg"
+ ],
+ "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+ "doublons": [],
+ "images": [
+  {
+   "fichier": "logo-sombre.png",
+   "nom": "logo-sombre",
+   "drapeau": "logo",
+   "largeur": 2000,
+   "hauteur": 976,
+   "ratio": "2:1",
+   "ratio_valeur": 2.049,
+   "orientation": "paysage",
+   "format": "png",
+   "poids": 72190,
+   "transparence": true,
+   "sujet": {
+    "x": 39.7,
+    "y": 27.9,
+    "l": 20.6,
+    "h": 29.4,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    50,
+    42
+   ],
+   "cadrage_css": "50% 42%",
+   "zones_calmes": [
+    {
+     "cote": "haut",
+     "score": 0.72,
+     "ton": "clair",
+     "recouvre_sujet": 0.04
+    },
+    {
+     "cote": "gauche",
+     "score": 0.25,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "droite",
+     "score": 0.2,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "bas",
+     "score": 0.2,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    }
+   ],
+   "qualite": {
+    "nettete": 46.1,
+    "bruit": 0.05,
+    "compression": 1,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "260aca24e595ada5",
+   "drapeaux": [
+    "logo",
+    "calme haut"
+   ]
+  },
+  {
+   "fichier": "evenements-vin-normandie.png",
+   "nom": "evenements-vin-normandie",
+   "drapeau": "plat",
+   "largeur": 838,
+   "hauteur": 2000,
+   "ratio": "9:21",
+   "ratio_valeur": 0.419,
+   "orientation": "portrait",
+   "format": "png",
+   "poids": 69289,
+   "transparence": true,
+   "sujet": {
+    "x": 39.7,
+    "y": 36.8,
+    "l": 20.6,
+    "h": 27.9,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    50,
+    50
+   ],
+   "cadrage_css": "50% 50%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.54,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "droite",
+     "score": 0.46,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "gauche",
+     "score": 0.45,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "haut",
+     "score": 0.43,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    }
+   ],
+   "qualite": {
+    "nettete": 31.3,
+    "bruit": 0.03,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "838 px de large"
+    ]
+   },
+   "lisible": false,
+   "empreinte": "69c4a2960f4c4d4d",
+   "drapeaux": [
+    "plat",
+    "petite"
+   ]
+  },
+  {
+   "fichier": "degustation-vin-normandie-comptoir.jpg",
+   "nom": "degustation-vin-normandie-comptoir",
+   "drapeau": "plat",
+   "largeur": 1500,
+   "hauteur": 2000,
+   "ratio": "3:4",
+   "ratio_valeur": 0.75,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 410858,
+   "transparence": false,
+   "sujet": {
+    "x": 13.2,
+    "y": 4.4,
+    "l": 63.2,
+    "h": 64.7,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    42,
+    40
+   ],
+   "cadrage_css": "42% 40%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.25,
+     "ton": "moyen",
+     "recouvre_sujet": 0.07
+    },
+    {
+     "cote": "haut",
+     "score": 0.12,
+     "ton": "sombre",
+     "recouvre_sujet": 0.55
+    },
+    {
+     "cote": "droite",
+     "score": 0.11,
+     "ton": "moyen",
+     "recouvre_sujet": 0.27
+    },
+    {
+     "cote": "gauche",
+     "score": 0.08,
+     "ton": "moyen",
+     "recouvre_sujet": 0.43
+    }
+   ],
+   "qualite": {
+    "nettete": 48,
+    "bruit": 0.53,
+    "compression": 0.96,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "un Lo2 · Vin de tracce · Babel 2024 · Tes lage · Terrare du laze · BAiC · Johie Hur",
+    "blocs": 7,
+    "surface": 11.9,
+    "details": [
+     {
+      "texte": "un Lo2",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Vin de tracce",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Babel 2024",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Tes lage",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Terrare du laze",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "BAiC",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Johie Hur",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "1fc5e1faf0d81919",
+   "drapeaux": [
+    "plat",
+    "texte décoratif"
+   ]
+  },
+  {
+   "fichier": "femme-goutant-vin-lors.jpg",
+   "nom": "femme-goutant-vin-lors",
+   "drapeau": "plat",
+   "largeur": 1333,
+   "hauteur": 2000,
+   "ratio": "2:3",
+   "ratio_valeur": 0.667,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 413559,
+   "transparence": false,
+   "sujet": {
+    "x": 43.5,
+    "y": 6.6,
+    "l": 56.5,
+    "h": 49.6,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    78,
+    33
+   ],
+   "cadrage_css": "78% 33%",
+   "zones_calmes": [
+    {
+     "cote": "haut",
+     "score": 0.42,
+     "ton": "sombre",
+     "recouvre_sujet": 0.46
+    },
+    {
+     "cote": "gauche",
+     "score": 0.41,
+     "ton": "sombre",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "bas",
+     "score": 0.29,
+     "ton": "sombre",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "droite",
+     "score": 0.09,
+     "ton": "sombre",
+     "recouvre_sujet": 0.5
+    }
+   ],
+   "qualite": {
+    "nettete": 35.7,
+    "bruit": 1.23,
+    "compression": 0.97,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "e0c4f8f8dadeb8b0",
+   "drapeaux": [
+    "plat",
+    "visage"
+   ]
+  },
+  {
+   "fichier": "degustation-vin-normandie.jpg",
+   "nom": "degustation-vin-normandie",
+   "drapeau": "plat",
+   "largeur": 1333,
+   "hauteur": 2000,
+   "ratio": "2:3",
+   "ratio_valeur": 0.667,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 525218,
+   "transparence": false,
+   "sujet": {
+    "x": 46.4,
+    "y": 20.1,
+    "l": 10.8,
+    "h": 9.6,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    52,
+    24
+   ],
+   "cadrage_css": "52% 24%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.21,
+     "ton": "sombre",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "gauche",
+     "score": 0.2,
+     "ton": "moyen",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "droite",
+     "score": 0.2,
+     "ton": "moyen",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "haut",
+     "score": 0.19,
+     "ton": "moyen",
+     "recouvre_sujet": 0.03
+    }
+   ],
+   "qualite": {
+    "nettete": 56,
+    "bruit": 1.2,
+    "compression": 1,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "f0f0c8c4f4f0f0e4",
+   "drapeaux": [
+    "plat",
+    "visage"
+   ]
+  },
+  {
+   "fichier": "degustation-vin-normandie-lors.jpg",
+   "nom": "degustation-vin-normandie-lors",
+   "drapeau": "plat",
+   "largeur": 1324,
+   "hauteur": 1600,
+   "ratio": "0.83",
+   "ratio_valeur": 0.828,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 183791,
+   "transparence": false,
+   "sujet": {
+    "x": 12,
+    "y": 10.5,
+    "l": 22.9,
+    "h": 24.9,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    23,
+    21
+   ],
+   "cadrage_css": "23% 21%",
+   "zones_calmes": [
+    {
+     "cote": "haut",
+     "score": 0.6,
+     "ton": "moyen",
+     "recouvre_sujet": 0.16
+    },
+    {
+     "cote": "gauche",
+     "score": 0.36,
+     "ton": "clair",
+     "recouvre_sujet": 0.14
+    },
+    {
+     "cote": "droite",
+     "score": 0.34,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "bas",
+     "score": 0.3,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    }
+   ],
+   "qualite": {
+    "nettete": 43.7,
+    "bruit": 0.68,
+    "compression": 0.98,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "3dbeccd9490bc364",
+   "drapeaux": [
+    "plat",
+    "visage"
+   ]
+  },
+  {
+   "fichier": "degustation-animation-vin-normandie.jpg",
+   "nom": "degustation-animation-vin-normandie",
+   "drapeau": "plat",
+   "largeur": 1320,
+   "hauteur": 1686,
+   "ratio": "4:5",
+   "ratio_valeur": 0.783,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 182405,
+   "transparence": false,
+   "sujet": {
+    "x": 52.6,
+    "y": 18.5,
+    "l": 41.4,
+    "h": 42.6,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    73,
+    37
+   ],
+   "cadrage_css": "73% 37%",
+   "zones_calmes": [
+    {
+     "cote": "haut",
+     "score": 0.54,
+     "ton": "moyen",
+     "recouvre_sujet": 0.2
+    },
+    {
+     "cote": "droite",
+     "score": 0.43,
+     "ton": "moyen",
+     "recouvre_sujet": 0.36
+    },
+    {
+     "cote": "gauche",
+     "score": 0.4,
+     "ton": "moyen",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "bas",
+     "score": 0.37,
+     "ton": "moyen",
+     "recouvre_sujet": 0
+    }
+   ],
+   "qualite": {
+    "nettete": 31.7,
+    "bruit": 1.12,
+    "compression": 1,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "1e262f3b93a9a90b",
+   "drapeaux": [
+    "plat",
+    "visage",
+    "petite"
+   ]
+  },
+  {
+   "fichier": "degustation-vin-normandie-pres.jpg",
+   "nom": "degustation-vin-normandie-pres",
+   "drapeau": "plat",
+   "largeur": 1320,
+   "hauteur": 1694,
+   "ratio": "0.78",
+   "ratio_valeur": 0.779,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 435539,
+   "transparence": false,
+   "sujet": {
+    "x": 13.3,
+    "y": 22.2,
+    "l": 71.9,
+    "h": 77.8,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    47,
+    56
+   ],
+   "cadrage_css": "47% 56%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.13,
+     "ton": "clair",
+     "recouvre_sujet": 0.72
+    },
+    {
+     "cote": "haut",
+     "score": 0.11,
+     "ton": "moyen",
+     "recouvre_sujet": 0.26
+    },
+    {
+     "cote": "droite",
+     "score": 0.03,
+     "ton": "moyen",
+     "recouvre_sujet": 0.49
+    },
+    {
+     "cote": "gauche",
+     "score": 0.02,
+     "ton": "clair",
+     "recouvre_sujet": 0.52
+    }
+   ],
+   "qualite": {
+    "nettete": 90.2,
+    "bruit": 1.39,
+    "compression": 1,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": {
+    "niveau": "marque",
+    "a_verifier": true,
+    "texte": "BLANC · Houst · 3, 50€ · ROSE · • Centrario · Beside Sand-Ne · TANINE · Sans alcool · Cocktails · TANNE · Bur nomade · 150 €",
+    "blocs": 12,
+    "surface": 4,
+    "details": [
+     {
+      "texte": "BLANC",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Houst",
+      "niveau": "marque"
+     },
+     {
+      "texte": "3, 50€",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "ROSE",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "• Centrario",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Beside Sand-Ne",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "TANINE",
+      "niveau": "marque"
+     },
+     {
+      "texte": "Sans alcool",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Cocktails",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "TANNE",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Bur nomade",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "150 €",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "033f92998ccd0b41",
+   "drapeaux": [
+    "plat",
+    "petite",
+    "filigrane ou marque"
+   ]
+  },
+  {
+   "fichier": "degustation-vin-blanc-normandie.jpg",
+   "nom": "degustation-vin-blanc-normandie",
+   "drapeau": "plat",
+   "largeur": 1320,
+   "hauteur": 1717,
+   "ratio": "0.77",
+   "ratio_valeur": 0.769,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 199379,
+   "transparence": false,
+   "sujet": {
+    "x": 25.7,
+    "y": 10.9,
+    "l": 68.4,
+    "h": 73.2,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    53,
+    45
+   ],
+   "cadrage_css": "53% 45%",
+   "zones_calmes": [
+    {
+     "cote": "gauche",
+     "score": 0.41,
+     "ton": "moyen",
+     "recouvre_sujet": 0.26
+    },
+    {
+     "cote": "haut",
+     "score": 0.3,
+     "ton": "moyen",
+     "recouvre_sujet": 0.47
+    },
+    {
+     "cote": "bas",
+     "score": 0.3,
+     "ton": "clair",
+     "recouvre_sujet": 0.37
+    },
+    {
+     "cote": "droite",
+     "score": 0.05,
+     "ton": "moyen",
+     "recouvre_sujet": 0.62
+    }
+   ],
+   "qualite": {
+    "nettete": 37.6,
+    "bruit": 0.79,
+    "compression": 1.02,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": {
+    "niveau": "marque",
+    "a_verifier": true,
+    "texte": "Bar · Cave · Nomade · Marre",
+    "blocs": 4,
+    "surface": 0.6,
+    "details": [
+     {
+      "texte": "Bar",
+      "niveau": "marque"
+     },
+     {
+      "texte": "Cave",
+      "niveau": "marque"
+     },
+     {
+      "texte": "Nomade",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Marre",
+      "niveau": "marque"
+     }
+    ]
+   },
+   "empreinte": "84dee3e3e32339fe",
+   "drapeaux": [
+    "plat",
+    "petite",
+    "filigrane ou marque"
+   ]
+  },
+  {
+   "fichier": "degustation-vin-normandie-professionnels.jpg",
+   "nom": "degustation-vin-normandie-professionnels",
+   "drapeau": "plat",
+   "largeur": 768,
+   "hauteur": 1024,
+   "ratio": "3:4",
+   "ratio_valeur": 0.75,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 145977,
+   "transparence": false,
+   "sujet": {
+    "x": 43.9,
+    "y": 13.4,
+    "l": 38.6,
+    "h": 25.3,
+    "source": "visage"
+   },
+   "visages": 2,
+   "cadrage": [
+    63,
+    25
+   ],
+   "cadrage_css": "63% 25%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.54,
+     "ton": "moyen",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "droite",
+     "score": 0.41,
+     "ton": "moyen",
+     "recouvre_sujet": 0.14
+    },
+    {
+     "cote": "gauche",
+     "score": 0.28,
+     "ton": "moyen",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "haut",
+     "score": 0.18,
+     "ton": "sombre",
+     "recouvre_sujet": 0.24
+    }
+   ],
+   "qualite": {
+    "nettete": 17.4,
+    "bruit": 0.59,
+    "compression": 1.14,
+    "faible": true,
+    "raisons": [
+     "768 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "VZ PEYRES",
+    "blocs": 1,
+    "surface": 0.2,
+    "details": [
+     {
+      "texte": "VZ PEYRES",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "3ca9e962b398e4e0",
+   "drapeaux": [
+    "plat",
+    "2 visages",
+    "petite",
+    "texte décoratif"
+   ]
+  },
+  {
+   "fichier": "degustation-vin-normandie-particuliers.jpg",
+   "nom": "degustation-vin-normandie-particuliers",
+   "drapeau": "plat",
+   "largeur": 768,
+   "hauteur": 1024,
+   "ratio": "3:4",
+   "ratio_valeur": 0.75,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 207426,
+   "transparence": false,
+   "sujet": {
+    "x": 44.5,
+    "y": 21.5,
+    "l": 51.6,
+    "h": 78.5,
+    "source": "corps"
+   },
+   "visages": 1,
+   "cadrage": [
+    74,
+    43
+   ],
+   "cadrage_css": "74% 43%",
+   "zones_calmes": [
+    {
+     "cote": "haut",
+     "score": 0.5,
+     "ton": "moyen",
+     "recouvre_sujet": 0.2
+    },
+    {
+     "cote": "gauche",
+     "score": 0.47,
+     "ton": "moyen",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "bas",
+     "score": 0.28,
+     "ton": "sombre",
+     "recouvre_sujet": 0.52
+    },
+    {
+     "cote": "droite",
+     "score": 0.25,
+     "ton": "moyen",
+     "recouvre_sujet": 0.71
+    }
+   ],
+   "qualite": {
+    "nettete": 30.8,
+    "bruit": 1.38,
+    "compression": 1.06,
+    "faible": true,
+    "raisons": [
+     "768 px de large"
+    ]
+   },
+   "lisible": false,
+   "empreinte": "6b6b696958d92424",
+   "drapeaux": [
+    "plat",
+    "visage",
+    "petite"
+   ]
+  },
+  {
+   "fichier": "degustation-animation-vin-normandie-2.jpg",
+   "nom": "degustation-animation-vin-normandie-2",
+   "drapeau": "plat",
+   "largeur": 768,
+   "hauteur": 1024,
+   "ratio": "3:4",
+   "ratio_valeur": 0.75,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 134549,
+   "transparence": false,
+   "sujet": {
+    "x": 22.1,
+    "y": 19.1,
+    "l": 50,
+    "h": 47.1,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    46,
+    43
+   ],
+   "cadrage_css": "46% 43%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.34,
+     "ton": "moyen",
+     "recouvre_sujet": 0.02
+    },
+    {
+     "cote": "droite",
+     "score": 0.19,
+     "ton": "moyen",
+     "recouvre_sujet": 0.14
+    },
+    {
+     "cote": "gauche",
+     "score": 0.15,
+     "ton": "moyen",
+     "recouvre_sujet": 0.21
+    },
+    {
+     "cote": "haut",
+     "score": 0.12,
+     "ton": "moyen",
+     "recouvre_sujet": 0.23
+    }
+   ],
+   "qualite": {
+    "nettete": 10.4,
+    "bruit": 0.5,
+    "compression": 1.01,
+    "faible": true,
+    "raisons": [
+     "768 px de large"
+    ]
+   },
+   "lisible": false,
+   "empreinte": "2f2b6a7e465868b6",
+   "drapeaux": [
+    "plat",
+    "petite"
+   ]
+  },
+  {
+   "fichier": "logo-atelier-lunettes-dessin.png",
+   "nom": "logo-atelier-lunettes-dessin",
+   "drapeau": "plat",
+   "largeur": 666,
+   "hauteur": 460,
+   "ratio": "1.45",
+   "ratio_valeur": 1.448,
+   "orientation": "paysage",
+   "format": "png",
+   "poids": 59328,
+   "transparence": false,
+   "sujet": {
+    "x": 16.8,
+    "y": 33.1,
+    "l": 73.8,
+    "h": 66.9,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    42,
+    50
+   ],
+   "cadrage_css": "42% 50%",
+   "zones_calmes": [
+    {
+     "cote": "gauche",
+     "score": 0.23,
+     "ton": "clair",
+     "recouvre_sujet": 0.39
+    },
+    {
+     "cote": "bas",
+     "score": 0.21,
+     "ton": "clair",
+     "recouvre_sujet": 0.74
+    },
+    {
+     "cote": "haut",
+     "score": 0.19,
+     "ton": "clair",
+     "recouvre_sujet": 0.04
+    },
+    {
+     "cote": "droite",
+     "score": 0.08,
+     "ton": "clair",
+     "recouvre_sujet": 0.51
+    }
+   ],
+   "qualite": {
+    "nettete": 48.7,
+    "bruit": 0.2,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "666 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "L'ATELIER · aux lunettes",
+    "blocs": 2,
+    "surface": 49.2,
+    "details": [
+     {
+      "texte": "L'ATELIER",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "aux lunettes",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "1f33b14d36634b27",
+   "drapeaux": [
+    "plat",
+    "petite",
+    "texte décoratif"
+   ]
+  },
+  {
+   "fichier": "logo-honeywell-technologies-rouge.png",
+   "nom": "logo-honeywell-technologies-rouge",
+   "drapeau": "plat",
+   "largeur": 738,
+   "hauteur": 387,
+   "ratio": "1.91",
+   "ratio_valeur": 1.907,
+   "orientation": "paysage",
+   "format": "png",
+   "poids": 23781,
+   "transparence": false,
+   "sujet": {
+    "x": 8,
+    "y": 37.6,
+    "l": 80.8,
+    "h": 31.1,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    46,
+    49
+   ],
+   "cadrage_css": "46% 49%",
+   "zones_calmes": [
+    {
+     "cote": "haut",
+     "score": 1,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "bas",
+     "score": 0.93,
+     "ton": "clair",
+     "recouvre_sujet": 0.09
+    },
+    {
+     "cote": "gauche",
+     "score": 0.39,
+     "ton": "clair",
+     "recouvre_sujet": 0.25
+    },
+    {
+     "cote": "droite",
+     "score": 0.37,
+     "ton": "clair",
+     "recouvre_sujet": 0.22
+    }
+   ],
+   "qualite": {
+    "nettete": 39.3,
+    "bruit": 0.08,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "738 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "Technologies",
+    "blocs": 1,
+    "surface": 10.4,
+    "details": [
+     {
+      "texte": "Technologies",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "4000735b4b4b0041",
+   "drapeaux": [
+    "plat",
+    "petite",
+    "texte décoratif",
+    "calme haut/bas"
+   ]
+  },
+  {
+   "fichier": "logo-esa-ecole-superieure.png",
+   "nom": "logo-esa-ecole-superieure",
+   "drapeau": "plat",
+   "largeur": 447,
+   "hauteur": 447,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "png",
+   "poids": 101897,
+   "transparence": false,
+   "sujet": {
+    "x": 13.1,
+    "y": 26.6,
+    "l": 77.4,
+    "h": 47.5,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    49,
+    51
+   ],
+   "cadrage_css": "49% 51%",
+   "zones_calmes": [
+    {
+     "cote": "haut",
+     "score": 0.67,
+     "ton": "sombre",
+     "recouvre_sujet": 0.19
+    },
+    {
+     "cote": "bas",
+     "score": 0.42,
+     "ton": "sombre",
+     "recouvre_sujet": 0.2
+    },
+    {
+     "cote": "droite",
+     "score": 0.41,
+     "ton": "moyen",
+     "recouvre_sujet": 0.36
+    },
+    {
+     "cote": "gauche",
+     "score": 0.35,
+     "ton": "sombre",
+     "recouvre_sujet": 0.32
+    }
+   ],
+   "qualite": {
+    "nettete": 75.5,
+    "bruit": 0.36,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "447 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "ESA · ÉCOLE SUPÉRIEURE · D'ASSURANCES",
+    "blocs": 3,
+    "surface": 29.4,
+    "details": [
+     {
+      "texte": "ESA",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "ÉCOLE SUPÉRIEURE",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "D'ASSURANCES",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "ffdf9494cad4ffff",
+   "drapeaux": [
+    "plat",
+    "petite",
+    "texte décoratif",
+    "calme haut"
+   ]
+  },
+  {
+   "fichier": "logo-banque-postale-fond.png",
+   "nom": "logo-banque-postale-fond",
+   "drapeau": "plat",
+   "largeur": 447,
+   "hauteur": 447,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "png",
+   "poids": 121032,
+   "transparence": false,
+   "sujet": {
+    "x": 26.5,
+    "y": 13.2,
+    "l": 33.8,
+    "h": 55.9,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    43,
+    42
+   ],
+   "cadrage_css": "43% 42%",
+   "zones_calmes": [
+    {
+     "cote": "droite",
+     "score": 0.37,
+     "ton": "moyen",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "haut",
+     "score": 0.35,
+     "ton": "moyen",
+     "recouvre_sujet": 0.21
+    },
+    {
+     "cote": "gauche",
+     "score": 0.26,
+     "ton": "moyen",
+     "recouvre_sujet": 0.19
+    },
+    {
+     "cote": "bas",
+     "score": 0.19,
+     "ton": "moyen",
+     "recouvre_sujet": 0.04
+    }
+   ],
+   "qualite": {
+    "nettete": 59.8,
+    "bruit": 0.45,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "447 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "BANQUE · POSTALE",
+    "blocs": 2,
+    "surface": 14.2,
+    "details": [
+     {
+      "texte": "BANQUE",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "POSTALE",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "0f337145c151230f",
+   "drapeaux": [
+    "plat",
+    "petite",
+    "texte décoratif"
+   ]
+  },
+  {
+   "fichier": "cb-scout5-hdpi.png",
+   "nom": "cb-scout5-hdpi",
+   "drapeau": "autre",
+   "largeur": 430,
+   "hauteur": 1670,
+   "ratio": "0.26",
+   "ratio_valeur": 0.257,
+   "orientation": "portrait",
+   "format": "png",
+   "poids": 104139,
+   "transparence": true,
+   "sujet": {
+    "x": 5.9,
+    "y": 4.4,
+    "l": 69.1,
+    "h": 63.2,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    37,
+    34
+   ],
+   "cadrage_css": "37% 34%",
+   "zones_calmes": [
+    {
+     "cote": "droite",
+     "score": 0.77,
+     "ton": "clair",
+     "recouvre_sujet": 0.24
+    },
+    {
+     "cote": "bas",
+     "score": 0.65,
+     "ton": "clair",
+     "recouvre_sujet": 0.05
+    },
+    {
+     "cote": "haut",
+     "score": 0.28,
+     "ton": "clair",
+     "recouvre_sujet": 0.6
+    },
+    {
+     "cote": "gauche",
+     "score": 0.14,
+     "ton": "clair",
+     "recouvre_sujet": 0.54
+    }
+   ],
+   "qualite": {
+    "nettete": 54.7,
+    "bruit": 0.17,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "430 px de large"
+    ]
+   },
+   "lisible": false,
+   "empreinte": "d7555552d0d0d0d0",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "calme droite/bas"
+   ]
+  },
+  {
+   "fichier": "me-contacter.webp",
+   "nom": "me-contacter",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 5770,
+   "transparence": false,
+   "sujet": {
+    "x": 10.3,
+    "y": 2.9,
+    "l": 58.8,
+    "h": 73.5,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    46,
+    51
+   ],
+   "cadrage_css": "46% 51%",
+   "zones_calmes": [
+    {
+     "cote": "droite",
+     "score": 0.88,
+     "ton": "clair",
+     "recouvre_sujet": 0.17
+    },
+    {
+     "cote": "bas",
+     "score": 0.78,
+     "ton": "clair",
+     "recouvre_sujet": 0.19
+    },
+    {
+     "cote": "haut",
+     "score": 0.7,
+     "ton": "clair",
+     "recouvre_sujet": 0.54
+    },
+    {
+     "cote": "gauche",
+     "score": 0.69,
+     "ton": "clair",
+     "recouvre_sujet": 0.55
+    }
+   ],
+   "qualite": {
+    "nettete": 23.1,
+    "bruit": 0.09,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "CORBIÈRE · GRANDE MOTTE · Sauvage",
+    "blocs": 3,
+    "surface": 4.6,
+    "details": [
+     {
+      "texte": "CORBIÈRE",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "GRANDE MOTTE",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Sauvage",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "6090a000200acad0",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "texte décoratif",
+    "calme droite/bas/haut/gauche"
+   ]
+  },
+  {
+   "fichier": "me-contacter-2.webp",
+   "nom": "me-contacter-2",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 4286,
+   "transparence": false,
+   "sujet": {
+    "x": 1.5,
+    "y": 11.8,
+    "l": 73.5,
+    "h": 55.9,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    39,
+    39
+   ],
+   "cadrage_css": "39% 39%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.93,
+     "ton": "clair",
+     "recouvre_sujet": 0.06
+    },
+    {
+     "cote": "droite",
+     "score": 0.85,
+     "ton": "clair",
+     "recouvre_sujet": 0.21
+    },
+    {
+     "cote": "haut",
+     "score": 0.74,
+     "ton": "clair",
+     "recouvre_sujet": 0.49
+    },
+    {
+     "cote": "gauche",
+     "score": 0.73,
+     "ton": "clair",
+     "recouvre_sujet": 0.54
+    }
+   ],
+   "qualite": {
+    "nettete": 3.4,
+    "bruit": 0.07,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large",
+     "floue"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "lEVIÈVE · Rte de la Mer",
+    "blocs": 2,
+    "surface": 1.9,
+    "details": [
+     {
+      "texte": "lEVIÈVE",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rte de la Mer",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "44c4840102020a14",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "floue",
+    "texte décoratif",
+    "calme bas/droite/haut/gauche"
+   ]
+  },
+  {
+   "fichier": "me-contacter-3.webp",
+   "nom": "me-contacter-3",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 6884,
+   "transparence": false,
+   "sujet": {
+    "x": 39.7,
+    "y": 2.9,
+    "l": 29.4,
+    "h": 20.6,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    54,
+    13
+   ],
+   "cadrage_css": "54% 13%",
+   "zones_calmes": [
+    {
+     "cote": "gauche",
+     "score": 0.92,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "bas",
+     "score": 0.92,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "droite",
+     "score": 0.9,
+     "ton": "clair",
+     "recouvre_sujet": 0.05
+    },
+    {
+     "cote": "haut",
+     "score": 0.83,
+     "ton": "clair",
+     "recouvre_sujet": 0.17
+    }
+   ],
+   "qualite": {
+    "nettete": 33.6,
+    "bruit": 0.11,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "Bois de la Motte · La Petite Garenne · Rte du Bosmele",
+    "blocs": 3,
+    "surface": 19.9,
+    "details": [
+     {
+      "texte": "Bois de la Motte",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "La Petite Garenne",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rte du Bosmele",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "1e05090021002010",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "texte décoratif",
+    "calme gauche/bas/droite/haut"
+   ]
+  },
+  {
+   "fichier": "me-contacter-4.webp",
+   "nom": "me-contacter-4",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 6704,
+   "transparence": false,
+   "sujet": {
+    "x": 10.3,
+    "y": 0,
+    "l": 52.9,
+    "h": 75,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    38,
+    33
+   ],
+   "cadrage_css": "38% 33%",
+   "zones_calmes": [
+    {
+     "cote": "droite",
+     "score": 0.93,
+     "ton": "clair",
+     "recouvre_sujet": 0.06
+    },
+    {
+     "cote": "bas",
+     "score": 0.79,
+     "ton": "clair",
+     "recouvre_sujet": 0.15
+    },
+    {
+     "cote": "haut",
+     "score": 0.68,
+     "ton": "clair",
+     "recouvre_sujet": 0.53
+    },
+    {
+     "cote": "gauche",
+     "score": 0.63,
+     "ton": "clair",
+     "recouvre_sujet": 0.56
+    }
+   ],
+   "qualite": {
+    "nettete": 24.4,
+    "bruit": 0.1,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "cropus · he saint-helle · LE BOUT · DE CRESSY",
+    "blocs": 4,
+    "surface": 8.6,
+    "details": [
+     {
+      "texte": "cropus",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "he saint-helle",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "LE BOUT",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "DE CRESSY",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "65888808907170a0",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "texte décoratif",
+    "calme droite/bas/haut"
+   ]
+  },
+  {
+   "fichier": "me-contacter-5.webp",
+   "nom": "me-contacter-5",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 5188,
+   "transparence": false,
+   "sujet": {
+    "x": 7.4,
+    "y": 1.5,
+    "l": 89.7,
+    "h": 79.4,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    52,
+    40
+   ],
+   "cadrage_css": "52% 40%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.79,
+     "ton": "clair",
+     "recouvre_sujet": 0.41
+    },
+    {
+     "cote": "gauche",
+     "score": 0.69,
+     "ton": "clair",
+     "recouvre_sujet": 0.65
+    },
+    {
+     "cote": "droite",
+     "score": 0.62,
+     "ton": "clair",
+     "recouvre_sujet": 0.74
+    },
+    {
+     "cote": "haut",
+     "score": 0.6,
+     "ton": "clair",
+     "recouvre_sujet": 0.86
+    }
+   ],
+   "qualite": {
+    "nettete": 17.7,
+    "bruit": 0.09,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "MESNIL-SAI · BEUVILLE · LE B",
+    "blocs": 3,
+    "surface": 2.9,
+    "details": [
+     {
+      "texte": "MESNIL-SAI",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "BEUVILLE",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "LE B",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "4100006060091010",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "texte décoratif",
+    "calme bas/gauche"
+   ]
+  },
+  {
+   "fichier": "me-contacter-6.webp",
+   "nom": "me-contacter-6",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 1980,
+   "transparence": false,
+   "sujet": {
+    "x": 41.2,
+    "y": 17.6,
+    "l": 26.5,
+    "h": 35.3,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    55,
+    35
+   ],
+   "cadrage_css": "55% 35%",
+   "zones_calmes": [
+    {
+     "cote": "gauche",
+     "score": 0.99,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "bas",
+     "score": 0.99,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "droite",
+     "score": 0.97,
+     "ton": "clair",
+     "recouvre_sujet": 0.07
+    },
+    {
+     "cote": "haut",
+     "score": 0.95,
+     "ton": "clair",
+     "recouvre_sujet": 0.13
+    }
+   ],
+   "qualite": {
+    "nettete": 1.8,
+    "bruit": 0.03,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large",
+     "floue"
+    ]
+   },
+   "lisible": false,
+   "empreinte": "0000000000000000",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "floue",
+    "calme gauche/bas/droite/haut"
+   ]
+  },
+  {
+   "fichier": "me-contacter-7.webp",
+   "nom": "me-contacter-7",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 3890,
+   "transparence": false,
+   "sujet": {
+    "x": 55.9,
+    "y": 27.9,
+    "l": 23.5,
+    "h": 19.1,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    67,
+    37
+   ],
+   "cadrage_css": "67% 37%",
+   "zones_calmes": [
+    {
+     "cote": "gauche",
+     "score": 0.98,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "bas",
+     "score": 0.97,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "haut",
+     "score": 0.95,
+     "ton": "clair",
+     "recouvre_sujet": 0.05
+    },
+    {
+     "cote": "droite",
+     "score": 0.88,
+     "ton": "clair",
+     "recouvre_sujet": 0.09
+    }
+   ],
+   "qualite": {
+    "nettete": 12.5,
+    "bruit": 0.05,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "Rte d'Auffay · SÉVIS",
+    "blocs": 2,
+    "surface": 3.6,
+    "details": [
+     {
+      "texte": "Rte d'Auffay",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "SÉVIS",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "4148414108201010",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "texte décoratif",
+    "calme gauche/bas/haut/droite"
+   ]
+  },
+  {
+   "fichier": "me-contacter-8.webp",
+   "nom": "me-contacter-8",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 6980,
+   "transparence": false,
+   "sujet": {
+    "x": 41.2,
+    "y": 13.2,
+    "l": 44.1,
+    "h": 26.5,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    64,
+    26
+   ],
+   "cadrage_css": "64% 26%",
+   "zones_calmes": [
+    {
+     "cote": "gauche",
+     "score": 0.98,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "bas",
+     "score": 0.97,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "droite",
+     "score": 0.74,
+     "ton": "clair",
+     "recouvre_sujet": 0.17
+    },
+    {
+     "cote": "haut",
+     "score": 0.66,
+     "ton": "clair",
+     "recouvre_sujet": 0.27
+    }
+   ],
+   "qualite": {
+    "nettete": 29.2,
+    "bruit": 0.11,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "Biville-la-Baignarde · Rte de la Mer",
+    "blocs": 2,
+    "surface": 4.8,
+    "details": [
+     {
+      "texte": "Biville-la-Baignarde",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rte de la Mer",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "18494a5203040402",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "texte décoratif",
+    "calme gauche/bas/droite/haut"
+   ]
+  },
+  {
+   "fichier": "me-contacter-9.webp",
+   "nom": "me-contacter-9",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 3850,
+   "transparence": false,
+   "sujet": {
+    "x": 32.4,
+    "y": 5.9,
+    "l": 47.1,
+    "h": 55.9,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    58,
+    37
+   ],
+   "cadrage_css": "58% 37%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.98,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "gauche",
+     "score": 0.94,
+     "ton": "clair",
+     "recouvre_sujet": 0.11
+    },
+    {
+     "cote": "droite",
+     "score": 0.83,
+     "ton": "clair",
+     "recouvre_sujet": 0.27
+    },
+    {
+     "cote": "haut",
+     "score": 0.8,
+     "ton": "clair",
+     "recouvre_sujet": 0.39
+    }
+   ],
+   "qualite": {
+    "nettete": 2.4,
+    "bruit": 0.06,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large",
+     "floue"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "Rte de la M",
+    "blocs": 1,
+    "surface": 1,
+    "details": [
+     {
+      "texte": "Rte de la M",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "03028484040c0c08",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "floue",
+    "texte décoratif",
+    "calme bas/gauche/droite/haut"
+   ]
+  },
+  {
+   "fichier": "me-contacter-10.webp",
+   "nom": "me-contacter-10",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 7242,
+   "transparence": false,
+   "sujet": {
+    "x": 47.1,
+    "y": 2.9,
+    "l": 41.2,
+    "h": 69.1,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    67,
+    46
+   ],
+   "cadrage_css": "67% 46%",
+   "zones_calmes": [
+    {
+     "cote": "gauche",
+     "score": 0.92,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "bas",
+     "score": 0.84,
+     "ton": "clair",
+     "recouvre_sujet": 0.08
+    },
+    {
+     "cote": "haut",
+     "score": 0.72,
+     "ton": "clair",
+     "recouvre_sujet": 0.38
+    },
+    {
+     "cote": "droite",
+     "score": 0.68,
+     "ton": "clair",
+     "recouvre_sujet": 0.49
+    }
+   ],
+   "qualite": {
+    "nettete": 32.8,
+    "bruit": 0.12,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "CRESSY · Rte d'Auffay · Rte de Montreuil · BEURRE AU COQ",
+    "blocs": 4,
+    "surface": 5.5,
+    "details": [
+     {
+      "texte": "CRESSY",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rte d'Auffay",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rte de Montreuil",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "BEURRE AU COQ",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "8d48c0c008878288",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "texte décoratif",
+    "calme gauche/bas/haut/droite"
+   ]
+  },
+  {
+   "fichier": "me-contacter-11.webp",
+   "nom": "me-contacter-11",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 3984,
+   "transparence": false,
+   "sujet": {
+    "x": 25,
+    "y": 2.9,
+    "l": 50,
+    "h": 36.8,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    50,
+    22
+   ],
+   "cadrage_css": "50% 22%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.99,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "droite",
+     "score": 0.92,
+     "ton": "clair",
+     "recouvre_sujet": 0.14
+    },
+    {
+     "cote": "gauche",
+     "score": 0.88,
+     "ton": "clair",
+     "recouvre_sujet": 0.14
+    },
+    {
+     "cote": "haut",
+     "score": 0.76,
+     "ton": "clair",
+     "recouvre_sujet": 0.46
+    }
+   ],
+   "qualite": {
+    "nettete": 2.6,
+    "bruit": 0.06,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large",
+     "floue"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "Rte d'Ordemare",
+    "blocs": 1,
+    "surface": 3.2,
+    "details": [
+     {
+      "texte": "Rte d'Ordemare",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "8224382041202010",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "floue",
+    "texte décoratif",
+    "calme bas/droite/gauche/haut"
+   ]
+  },
+  {
+   "fichier": "me-contacter-12.webp",
+   "nom": "me-contacter-12",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 7378,
+   "transparence": false,
+   "sujet": {
+    "x": 4.2,
+    "y": 5.4,
+    "l": 67.2,
+    "h": 68,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    43,
+    45
+   ],
+   "cadrage_css": "43% 45%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.84,
+     "ton": "clair",
+     "recouvre_sujet": 0.16
+    },
+    {
+     "cote": "droite",
+     "score": 0.77,
+     "ton": "clair",
+     "recouvre_sujet": 0.19
+    },
+    {
+     "cote": "haut",
+     "score": 0.76,
+     "ton": "clair",
+     "recouvre_sujet": 0.57
+    },
+    {
+     "cote": "gauche",
+     "score": 0.72,
+     "ton": "clair",
+     "recouvre_sujet": 0.61
+    }
+   ],
+   "qualite": {
+    "nettete": 34.1,
+    "bruit": 0.12,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "LE MONT JOLY · Rue de Brometuit · MOI · Heuglevil",
+    "blocs": 4,
+    "surface": 12.4,
+    "details": [
+     {
+      "texte": "LE MONT JOLY",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rue de Brometuit",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "MOI",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Heuglevil",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "0000221101a3100c",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "texte décoratif",
+    "calme bas/droite/haut/gauche"
+   ]
+  },
+  {
+   "fichier": "me-contacter-13.webp",
+   "nom": "me-contacter-13",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 9968,
+   "transparence": false,
+   "sujet": {
+    "x": 19.1,
+    "y": 22.1,
+    "l": 36.8,
+    "h": 22.1,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    38,
+    33
+   ],
+   "cadrage_css": "38% 33%",
+   "zones_calmes": [
+    {
+     "cote": "droite",
+     "score": 0.88,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "bas",
+     "score": 0.87,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "gauche",
+     "score": 0.74,
+     "ton": "clair",
+     "recouvre_sujet": 0.12
+    },
+    {
+     "cote": "haut",
+     "score": 0.72,
+     "ton": "clair",
+     "recouvre_sujet": 0.14
+    }
+   ],
+   "qualite": {
+    "nettete": 36,
+    "bruit": 0.17,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "JVAL · Rte d'Auffa · Saint-Denis-sur-Scie · te de lotes · IS DU FIL · 2 de la Scie",
+    "blocs": 6,
+    "surface": 14.7,
+    "details": [
+     {
+      "texte": "JVAL",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rte d'Auffa",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Saint-Denis-sur-Scie",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "te de lotes",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "IS DU FIL",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "2 de la Scie",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "81812e24c1c0e342",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "texte décoratif",
+    "calme droite/bas/gauche/haut"
+   ]
+  },
+  {
+   "fichier": "me-contacter-14.webp",
+   "nom": "me-contacter-14",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 4274,
+   "transparence": false,
+   "sujet": {
+    "x": 4.4,
+    "y": 29.4,
+    "l": 19.1,
+    "h": 19.1,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    14,
+    39
+   ],
+   "cadrage_css": "14% 39%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.98,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "haut",
+     "score": 0.97,
+     "ton": "clair",
+     "recouvre_sujet": 0.03
+    },
+    {
+     "cote": "droite",
+     "score": 0.93,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "gauche",
+     "score": 0.9,
+     "ton": "clair",
+     "recouvre_sujet": 0.09
+    }
+   ],
+   "qualite": {
+    "nettete": 3.3,
+    "bruit": 0.07,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large",
+     "floue"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "e Namsos · MESNI",
+    "blocs": 2,
+    "surface": 1.6,
+    "details": [
+     {
+      "texte": "e Namsos",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "MESNI",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "5050c2c040869020",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "floue",
+    "texte décoratif",
+    "calme bas/haut/droite/gauche"
+   ]
+  },
+  {
+   "fichier": "me-contacter-15.webp",
+   "nom": "me-contacter-15",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 9058,
+   "transparence": false,
+   "sujet": {
+    "x": 7.4,
+    "y": 2.9,
+    "l": 45.6,
+    "h": 67.6,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    29,
+    39
+   ],
+   "cadrage_css": "29% 39%",
+   "zones_calmes": [
+    {
+     "cote": "droite",
+     "score": 0.98,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "bas",
+     "score": 0.89,
+     "ton": "clair",
+     "recouvre_sujet": 0.07
+    },
+    {
+     "cote": "haut",
+     "score": 0.7,
+     "ton": "clair",
+     "recouvre_sujet": 0.42
+    },
+    {
+     "cote": "gauche",
+     "score": 0.56,
+     "ton": "clair",
+     "recouvre_sujet": 0.55
+    }
+   ],
+   "qualite": {
+    "nettete": 39.7,
+    "bruit": 0.15,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "VT PINÇON · Rte de la Vallée · e-sur-Scie · Rte de la Corbière · a valle",
+    "blocs": 5,
+    "surface": 19.5,
+    "details": [
+     {
+      "texte": "VT PINÇON",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rte de la Vallée",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "e-sur-Scie",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rte de la Corbière",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "a valle",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "686040e0b0888892",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "texte décoratif",
+    "calme droite/bas/haut"
+   ]
+  },
+  {
+   "fichier": "me-contacter-16.webp",
+   "nom": "me-contacter-16",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 9746,
+   "transparence": false,
+   "sujet": {
+    "x": 7.4,
+    "y": 33.8,
+    "l": 66.2,
+    "h": 32.4,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    47,
+    49
+   ],
+   "cadrage_css": "47% 49%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.91,
+     "ton": "clair",
+     "recouvre_sujet": 0.02
+    },
+    {
+     "cote": "haut",
+     "score": 0.9,
+     "ton": "clair",
+     "recouvre_sujet": 0.02
+    },
+    {
+     "cote": "gauche",
+     "score": 0.84,
+     "ton": "clair",
+     "recouvre_sujet": 0.26
+    },
+    {
+     "cote": "droite",
+     "score": 0.77,
+     "ton": "clair",
+     "recouvre_sujet": 0.11
+    }
+   ],
+   "qualite": {
+    "nettete": 36.6,
+    "bruit": 0.14,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "- SAUVAL · Rte · Rue Duquesne · Rue de Verdun · Rue Georges Clemenceau",
+    "blocs": 5,
+    "surface": 25.3,
+    "details": [
+     {
+      "texte": "- SAUVAL",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rte",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rue Duquesne",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rue de Verdun",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rue Georges Clemenceau",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "0401104d63074400",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "texte décoratif",
+    "calme bas/haut/gauche/droite"
+   ]
+  },
+  {
+   "fichier": "me-contacter-17.webp",
+   "nom": "me-contacter-17",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 11982,
+   "transparence": false,
+   "sujet": {
+    "x": 22.1,
+    "y": 17.6,
+    "l": 42.6,
+    "h": 48.5,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    43,
+    45
+   ],
+   "cadrage_css": "43% 45%",
+   "zones_calmes": [
+    {
+     "cote": "droite",
+     "score": 0.8,
+     "ton": "clair",
+     "recouvre_sujet": 0.06
+    },
+    {
+     "cote": "haut",
+     "score": 0.76,
+     "ton": "clair",
+     "recouvre_sujet": 0.21
+    },
+    {
+     "cote": "bas",
+     "score": 0.74,
+     "ton": "clair",
+     "recouvre_sujet": 0.01
+    },
+    {
+     "cote": "gauche",
+     "score": 0.7,
+     "ton": "clair",
+     "recouvre_sujet": 0.22
+    }
+   ],
+   "qualite": {
+    "nettete": 36.5,
+    "bruit": 0.21,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "SAINTE-CATHERINE · UFFAY · Rue Jean Macé · LE CLOS · JACQUET · TROMPETTE · Rte du Bosme · Rue.",
+    "blocs": 8,
+    "surface": 15.9,
+    "details": [
+     {
+      "texte": "SAINTE-CATHERINE",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "UFFAY",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rue Jean Macé",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "LE CLOS",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "JACQUET",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "TROMPETTE",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rte du Bosme",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "Rue.",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "080489d51a3db2ea",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "texte décoratif",
+    "calme droite/haut/bas/gauche"
+   ]
+  },
+  {
+   "fichier": "me-contacter-18.webp",
+   "nom": "me-contacter-18",
+   "drapeau": "autre",
+   "largeur": 512,
+   "hauteur": 512,
+   "ratio": "1:1",
+   "ratio_valeur": 1,
+   "orientation": "carre",
+   "format": "webp",
+   "poids": 5070,
+   "transparence": false,
+   "sujet": {
+    "x": 57.4,
+    "y": 14.7,
+    "l": 23.5,
+    "h": 66.2,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    69,
+    44
+   ],
+   "cadrage_css": "69% 44%",
+   "zones_calmes": [
+    {
+     "cote": "gauche",
+     "score": 0.98,
+     "ton": "clair",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "haut",
+     "score": 0.88,
+     "ton": "clair",
+     "recouvre_sujet": 0.14
+    },
+    {
+     "cote": "bas",
+     "score": 0.84,
+     "ton": "clair",
+     "recouvre_sujet": 0.11
+    },
+    {
+     "cote": "droite",
+     "score": 0.73,
+     "ton": "clair",
+     "recouvre_sujet": 0.35
+    }
+   ],
+   "qualite": {
+    "nettete": 15.4,
+    "bruit": 0.08,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "512 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "decoratif",
+    "a_verifier": false,
+    "texte": "Rte de Bennetot · BRENNETUIT",
+    "blocs": 2,
+    "surface": 8.2,
+    "details": [
+     {
+      "texte": "Rte de Bennetot",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "BRENNETUIT",
+      "niveau": "decoratif"
+     }
+    ]
+   },
+   "empreinte": "2013131522232350",
+   "drapeaux": [
+    "autre",
+    "petite",
+    "texte décoratif",
+    "calme gauche/haut/bas/droite"
+   ]
+  },
+  {
+   "fichier": "catalogue-tanine-acces-cours.png",
+   "nom": "catalogue-tanine-acces-cours",
+   "drapeau": "plat",
+   "largeur": 844,
+   "hauteur": 1012,
+   "ratio": "0.83",
+   "ratio_valeur": 0.834,
+   "orientation": "portrait",
+   "format": "png",
+   "poids": 134614,
+   "transparence": true,
+   "sujet": {
+    "x": 18.2,
+    "y": 0,
+    "l": 60.6,
+    "h": 79.2,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    50,
+    42
+   ],
+   "cadrage_css": "50% 42%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.81,
+     "ton": "moyen",
+     "recouvre_sujet": 0.25
+    },
+    {
+     "cote": "haut",
+     "score": 0.74,
+     "ton": "moyen",
+     "recouvre_sujet": 0.61
+    },
+    {
+     "cote": "gauche",
+     "score": 0.6,
+     "ton": "moyen",
+     "recouvre_sujet": 0.43
+    },
+    {
+     "cote": "droite",
+     "score": 0.6,
+     "ton": "moyen",
+     "recouvre_sujet": 0.37
+    }
+   ],
+   "qualite": {
+    "nettete": 36.1,
+    "bruit": 0.08,
+    "compression": 1,
+    "faible": true,
+    "raisons": [
+     "844 px de large"
+    ]
+   },
+   "lisible": {
+    "niveau": "marque",
+    "a_verifier": true,
+    "texte": "Clémence PINNA · DARTE · CADEAU · OFFERTE · TANINE",
+    "blocs": 5,
+    "surface": 13.5,
+    "details": [
+     {
+      "texte": "Clémence PINNA",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "DARTE",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "CADEAU",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "OFFERTE",
+      "niveau": "decoratif"
+     },
+     {
+      "texte": "TANINE",
+      "niveau": "marque"
+     }
+    ]
+   },
+   "empreinte": "08480c0b0b244a08",
+   "drapeaux": [
+    "plat",
+    "petite",
+    "filigrane ou marque",
+    "calme bas/haut"
+   ]
+  },
+  {
+   "fichier": "soiree-degustation-vins-domicile.jpg",
+   "nom": "soiree-degustation-vins-domicile",
+   "drapeau": "plat",
+   "largeur": 1333,
+   "hauteur": 2000,
+   "ratio": "2:3",
+   "ratio_valeur": 0.667,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 250336,
+   "transparence": false,
+   "sujet": {
+    "x": 24.6,
+    "y": 0,
+    "l": 57.4,
+    "h": 50.5,
+    "source": "visage"
+   },
+   "visages": 1,
+   "cadrage": [
+    53,
+    13
+   ],
+   "cadrage_css": "53% 13%",
+   "zones_calmes": [
+    {
+     "cote": "gauche",
+     "score": 0.74,
+     "ton": "sombre",
+     "recouvre_sujet": 0.19
+    },
+    {
+     "cote": "bas",
+     "score": 0.44,
+     "ton": "sombre",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "haut",
+     "score": 0.2,
+     "ton": "sombre",
+     "recouvre_sujet": 0.57
+    },
+    {
+     "cote": "droite",
+     "score": 0.1,
+     "ton": "sombre",
+     "recouvre_sujet": 0.28
+    }
+   ],
+   "qualite": {
+    "nettete": 14.3,
+    "bruit": 0.46,
+    "compression": 0.99,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "7a7ed2fb3b7bfabb",
+   "drapeaux": [
+    "plat",
+    "visage",
+    "calme gauche"
+   ]
+  },
+  {
+   "fichier": "soiree-degustation-vins-domicile-2.jpg",
+   "nom": "soiree-degustation-vins-domicile-2",
+   "drapeau": "plat",
+   "largeur": 1333,
+   "hauteur": 2000,
+   "ratio": "2:3",
+   "ratio_valeur": 0.667,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 297701,
+   "transparence": false,
+   "sujet": {
+    "x": 0,
+    "y": 18.2,
+    "l": 72.4,
+    "h": 80.8,
+    "source": "corps"
+   },
+   "visages": 2,
+   "cadrage": [
+    62,
+    42
+   ],
+   "cadrage_css": "62% 42%",
+   "zones_calmes": [
+    {
+     "cote": "droite",
+     "score": 0.57,
+     "ton": "sombre",
+     "recouvre_sujet": 0.25
+    },
+    {
+     "cote": "bas",
+     "score": 0.52,
+     "ton": "sombre",
+     "recouvre_sujet": 0.7
+    },
+    {
+     "cote": "haut",
+     "score": 0.48,
+     "ton": "sombre",
+     "recouvre_sujet": 0.35
+    },
+    {
+     "cote": "gauche",
+     "score": 0.32,
+     "ton": "sombre",
+     "recouvre_sujet": 0.81
+    }
+   ],
+   "qualite": {
+    "nettete": 34.2,
+    "bruit": 0.95,
+    "compression": 0.96,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "70f0e05c78646cd9",
+   "drapeaux": [
+    "plat",
+    "2 visages"
+   ]
+  },
+  {
+   "fichier": "faites-evenement-vrai-moment.jpg",
+   "nom": "faites-evenement-vrai-moment",
+   "drapeau": "autre",
+   "largeur": 1500,
+   "hauteur": 2000,
+   "ratio": "3:4",
+   "ratio_valeur": 0.75,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 809502,
+   "transparence": false,
+   "sujet": {
+    "x": 36.8,
+    "y": 8.8,
+    "l": 35.3,
+    "h": 57.4,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    54,
+    37
+   ],
+   "cadrage_css": "54% 37%",
+   "zones_calmes": [
+    {
+     "cote": "bas",
+     "score": 0.33,
+     "ton": "moyen",
+     "recouvre_sujet": 0.01
+    },
+    {
+     "cote": "gauche",
+     "score": 0.24,
+     "ton": "moyen",
+     "recouvre_sujet": 0.05
+    },
+    {
+     "cote": "droite",
+     "score": 0.17,
+     "ton": "moyen",
+     "recouvre_sujet": 0.17
+    },
+    {
+     "cote": "haut",
+     "score": 0.15,
+     "ton": "moyen",
+     "recouvre_sujet": 0.26
+    }
+   ],
+   "qualite": {
+    "nettete": 83.4,
+    "bruit": 1.59,
+    "compression": 0.98,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "b133e37331191bc7",
+   "drapeaux": [
+    "autre"
+   ]
+  },
+  {
+   "fichier": "presenter-nouveau-produit-pendant.jpg",
+   "nom": "presenter-nouveau-produit-pendant",
+   "drapeau": "produit",
+   "largeur": 1500,
+   "hauteur": 2000,
+   "ratio": "3:4",
+   "ratio_valeur": 0.75,
+   "orientation": "portrait",
+   "format": "jpeg",
+   "poids": 530789,
+   "transparence": false,
+   "sujet": {
+    "x": 26.5,
+    "y": 30.9,
+    "l": 50,
+    "h": 20.6,
+    "source": "saillance"
+   },
+   "visages": 0,
+   "cadrage": [
+    51,
+    41
+   ],
+   "cadrage_css": "51% 41%",
+   "zones_calmes": [
+    {
+     "cote": "haut",
+     "score": 0.23,
+     "ton": "clair",
+     "recouvre_sujet": 0.06
+    },
+    {
+     "cote": "bas",
+     "score": 0.21,
+     "ton": "moyen",
+     "recouvre_sujet": 0
+    },
+    {
+     "cote": "gauche",
+     "score": 0.18,
+     "ton": "moyen",
+     "recouvre_sujet": 0.07
+    },
+    {
+     "cote": "droite",
+     "score": 0.17,
+     "ton": "moyen",
+     "recouvre_sujet": 0.08
+    }
+   ],
+   "qualite": {
+    "nettete": 52,
+    "bruit": 0.95,
+    "compression": 0.99,
+    "faible": false,
+    "raisons": []
+   },
+   "lisible": false,
+   "empreinte": "30c1fcdef29293f3",
+   "drapeaux": [
+    "produit"
+   ]
+  }
+ ]
+}
