@@ -39,10 +39,10 @@ export default (c) => {
     <div class="pretexte-texte">
       <h2 data-anime="lignes">${v('manifeste.titre')}</h2>
       <p class="pretexte-intro" data-anime="mots">${v('manifeste.texte')}</p>
-      <ul class="promesses">
-        <li><span class="promesse-icone">${icones.bouteille}</span><h3>${v('manifeste.p1t')}</h3><p>${v('manifeste.p1')}</p></li>
-        <li><span class="promesse-icone">${icones.verre}</span><h3>${v('manifeste.p2t')}</h3><p>${v('manifeste.p2')}</p></li>
-        <li><span class="promesse-icone">${icones.camion}</span><h3>${v('manifeste.p3t')}</h3><p>${v('manifeste.p3')}</p></li>
+      <ul class="promesses" data-pictos>
+        <li><span class="promesse-icone picto">${icones.bouteille}</span><h3>${v('manifeste.p1t')}</h3><p>${v('manifeste.p1')}</p></li>
+        <li><span class="promesse-icone picto">${icones.verre}</span><h3>${v('manifeste.p2t')}</h3><p>${v('manifeste.p2')}</p></li>
+        <li><span class="promesse-icone picto">${icones.camion}</span><h3>${v('manifeste.p3t')}</h3><p>${v('manifeste.p3')}</p></li>
       </ul>
     </div>
     ${c.media({ nom: 'verre-roses', alt: c.s('accueil.manifeste.p1t') + ' : ' + 'un verre de vin blanc et des roses sur le comptoir de Michel', classe: 'pretexte-media', sizes: '(max-width: 760px) 100vw, 38vw', attrs: 'data-anime="rideau"' })}
@@ -182,7 +182,7 @@ export default (c) => {
 <section class="fin" id="fin">
   <div class="conteneur fin-grille">
     <div class="fin-verre" aria-hidden="true">
-      <div class="logo-verre logo-verre--clair">
+      <div class="logo-verre logo-verre--clair" data-remplir>
         <img class="logo-verre-trait" src="/assets/images/logo-tanine-clair.png" alt="" width="640" height="312" loading="lazy">
         <span class="logo-verre-vin" data-effet="verre"></span><span class="logo-verre-coeur"></span>
       </div>

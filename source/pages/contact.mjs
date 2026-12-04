@@ -31,6 +31,10 @@ export default (c) => {
     <div class="fpe__tete">
       <h2 class="fpe__h2" data-anime="lignes">${t('devisT')}</h2>
       <p class="fpe__intro">${t('devisTexte')}</p>
+      <div class="vive-voix" data-anime>
+        ${c.media({ nom: 'clemence', alt: 'Clémence Pinna', cadrage: '66% 31%', classe: 'vive-voix-photo', sizes: '80px' })}
+        <p><strong>${t('viveT')}</strong><span>${t('vive')} <a href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></span></p>
+      </div>
     </div>
     <div class="fpe__carton">
       <form class="fpe__form" novalidate action="#">

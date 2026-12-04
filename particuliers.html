@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#FAF6EF">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -200,8 +200,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="compris" id="compris">
   <div class="conteneur">
     <h2 data-anime="lignes">Ce qui est compris</h2>
-    <ul class="compris-liste" data-anime="cascade">
-      <li><span class="compris-icone"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 34V14a3 3 0 0 1 3-3h24l6 9 6 3v11z"/><circle cx="13" cy="36" r="4"/><circle cx="35" cy="36" r="4"/></svg></span><h3>Le déplacement</h3><p>Chez vous, partout en Normandie et en Île-de-France.</p></li><li><span class="compris-icone"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 4h20c1 10-2 17-10 18C16 21 13 14 14 4z"/><path d="M24 22v18M16 44h16"/></svg></span><h3>La verrerie</h3><p>Les verres sont fournis.</p></li><li><span class="compris-icone"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 40h36M10 40V22h28v18M16 22V12h16v10"/></svg></span><h3>La mise en place et le rangement</h3><p>Installation avant, rangement après.</p></li><li><span class="compris-icone"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 8h28l-4 32H14z"/><path d="M12 20h24"/></svg></span><h3>Le matériel de dégustation</h3><p>Crachoirs et supports.</p></li><li><span class="compris-icone"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="18" width="36" height="16" rx="8"/><circle cx="16" cy="26" r="2"/><circle cx="26" cy="24" r="2"/><circle cx="33" cy="28" r="2"/></svg></span><h3>Les planches ou le buffet</h3><p>Quand ils sont prévus dans la formule.</p></li>
+    <ul class="compris-liste" data-anime="cascade" data-pictos>
+      <li><span class="compris-icone picto"><svg viewBox="0 0 48 48" aria-hidden="true" data-effet="compris"><path class="pv-vin" d="M9 18h16v6H9z"/><path pathLength="1" d="M4 34V14a3 3 0 0 1 3-3h24l6 9 6 3v11z"/><circle pathLength="1" cx="13" cy="36" r="4"/><circle pathLength="1" cx="35" cy="36" r="4"/><path pathLength="1" d="M8 17h18v8H8z"/></svg></span><h3>Le déplacement</h3><p>Chez vous, partout en Normandie et en Île-de-France.</p></li><li><span class="compris-icone picto"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="pv-vin" d="M15 12h18c0 5-3 9-9 10-6-1-9-5-9-10z"/><path pathLength="1" d="M14 4h20c1 10-2 17-10 18C16 21 13 14 14 4z"/><path pathLength="1" d="M24 22v18M16 44h16"/></svg></span><h3>La verrerie</h3><p>Les verres sont fournis.</p></li><li><span class="compris-icone picto"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="pv-vin" d="M10 22h28v5H10z"/><path pathLength="1" d="M6 40h36"/><path pathLength="1" d="M10 40V22h28v18"/><path pathLength="1" d="M16 22V12h16v10"/></svg></span><h3>La mise en place et le rangement</h3><p>Installation avant, rangement après.</p></li><li><span class="compris-icone picto"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="pv-vin" d="M12.5 28h23L34 40H14z"/><path pathLength="1" d="M10 8h28l-4 32H14z"/><path pathLength="1" d="M12 20h24"/></svg></span><h3>Le matériel de dégustation</h3><p>Crachoirs et supports.</p></li><li><span class="compris-icone picto"><svg viewBox="0 0 48 48" aria-hidden="true"><circle class="pv-vin" cx="26" cy="24" r="3"/><rect pathLength="1" x="6" y="18" width="36" height="16" rx="8"/><circle pathLength="1" cx="16" cy="26" r="2"/><circle pathLength="1" cx="33" cy="28" r="2"/></svg></span><h3>Les planches ou le buffet</h3><p>Quand ils sont prévus dans la formule.</p></li>
     </ul>
   </div>
 </section>
@@ -227,6 +227,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="bande-appel" id="appel">
   <div class="conteneur bande-grille">
+    <svg class="trinquer" viewBox="0 0 120 84" aria-hidden="true" data-effet="trinquer"><g class="tq-g"><path class="tq-vin" d="M21.5 22h23c0 10-4 17-11.5 19-7.5-2-11.5-9-11.5-19z"/><path class="tq-trait" d="M20 10h26c2 18-3 30-13 32-10-2-15-14-13-32zM33 42v32M23 76h20"/></g><g class="tq-d"><path class="tq-vin" d="M75.5 22h23c0 10-4 17-11.5 19-7.5-2-11.5-9-11.5-19z"/><path class="tq-trait" d="M74 10h26c2 18-3 30-13 32-10-2-15-14-13-32zM87 42v32M77 76h20"/></g><g class="tq-eclat"><path d="M60 6V-2M51 8l-5-6M69 8l5-6"/></g></svg>
     <div><h2 data-anime="lignes">Une date, un lieu, un nombre d&#39;invités ?</h2><p>C&#39;est tout ce qu&#39;il faut pour commencer. Réponse sous 24 à 48 h.</p></div>
     <p class="bande-actions"><a href="/contact#devis" class="bouton" data-libelle="Contact">Demander un devis</a><a class="bouton bouton--contour" href="tel:+33745246624">07 45 24 66 24</a></p>
   </div>

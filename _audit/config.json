@@ -1,5 +1,26 @@
 {
   "siteActuel": "www.tanine.fr",
-  "pagesTypes": ["/", "/particuliers", "/professionnels", "/carte-cadeau", "/contact"],
-  "effets": ["michel", "verre", "carte", "guirlande", "pictos", "bouchon", "etiquettes", "tournee", "occasions", "banquet"]
+  "pagesTypes": [
+    "/",
+    "/particuliers",
+    "/professionnels",
+    "/carte-cadeau",
+    "/contact"
+  ],
+  "effets": [
+    "michel",
+    "verre",
+    "carte",
+    "guirlande",
+    "pictos",
+    "bouchon",
+    "etiquettes",
+    "tournee",
+    "occasions",
+    "banquet",
+    "compris",
+    "pro-pictos",
+    "trinquer",
+    "verre-pro"
+  ]
 }

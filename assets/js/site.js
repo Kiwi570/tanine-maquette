@@ -5,7 +5,7 @@
      et l'ardoise des formules vient en plein écran ;
    - verre (appel final) : le verre du logo se remplit quand on arrive en bas de l'accueil ;
    - carte (page Carte cadeau) : la carte se compose en direct avec le formulaire. */
-import { demarrer, versObjet, aller, boucle, quand } from './socle/index.js?v=2';
+import { demarrer, versObjet, aller, boucle, quand } from './socle/index.js?v=3';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -25,21 +25,22 @@ function guirlande() {
 
 /* Pictos des promesses : déclencheur sur la section, gardé (drapeau), jamais sur les éléments eux-mêmes. */
 function pictos() {
-  const ul = document.querySelector('.promesses');
-  if (!ul) return;
-  if (retour() || !ST) { ul.classList.add('trace'); return; }
-  let fait = false;
-  ST.create({ trigger: ul.closest('section'), start: 'top 60%', onEnter: () => {
-    if (fait || !gsap) { ul.classList.add('trace'); return; }
-    fait = true;
-    const icones = [...ul.querySelectorAll('.promesse-icone svg')];
-    icones.forEach((svg, i) => {
-      gsap.fromTo(svg, { scale: 0.7, rotation: -8 }, { scale: 1, rotation: 0, duration: 0.7, delay: i * 0.18, ease: 'back.out(2)' });
-      gsap.fromTo(svg.querySelectorAll('[pathLength]'), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.1, delay: i * 0.18, ease: 'power2.inOut' });
-      gsap.fromTo(svg.querySelectorAll('.pv-vin'), { scaleY: 0, transformOrigin: '50% 100%' }, { scaleY: 1, duration: 0.8, delay: i * 0.18 + 0.8, ease: 'power3.out' });
-    });
-    ul.classList.add('trace');
-  } });
+  /* v3 : même dessin au trait pour toutes les listes à pictogrammes ([data-pictos]) : promesses, ce qui est compris, occasions pro. */
+  document.querySelectorAll('[data-pictos]').forEach((ul) => {
+    if (retour() || !ST || !gsap) { ul.classList.add('trace'); return; }
+    let fait = false;
+    ST.create({ trigger: ul, start: 'top 80%', onEnter: () => {
+      if (fait) return;
+      fait = true;
+      [...ul.querySelectorAll('.picto svg')].forEach((svg, i) => {
+        const d = i * 0.16;
+        gsap.fromTo(svg, { scale: 0.7, rotation: -8 }, { scale: 1, rotation: 0, duration: 0.7, delay: d, ease: 'back.out(2)' });
+        gsap.fromTo(svg.querySelectorAll('[pathLength]'), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.1, delay: d, ease: 'power2.inOut' });
+        gsap.fromTo(svg.querySelectorAll('.pv-vin'), { scaleY: 0, transformOrigin: '50% 100%' }, { scaleY: 1, duration: 0.8, delay: d + 0.8, ease: 'power3.out' });
+      });
+      ul.classList.add('trace');
+    } });
+  });
 }
 
 /* Parcours de Clémence : le bouchon descend le trait au défilement et allume les étapes passées. */
@@ -107,6 +108,37 @@ function banquet() {
   ST.create({ trigger: ol, start: 'top 85%', end: 'bottom 40%', scrub: 0.5, onUpdate: (st) => maj(st.progress), onRefresh: (st) => maj(st.progress) });
 }
 
+/* v3 : Particuliers, bande d'appel : les deux verres trinquent quand la bande arrive, et de nouveau au survol. */
+function trinquer() {
+  const svg = document.querySelector('.trinquer');
+  if (!svg || !gsap) return;
+  const g = svg.querySelector('.tq-g');
+  const d = svg.querySelector('.tq-d');
+  const eclat = svg.querySelector('.tq-eclat');
+  gsap.set(g, { svgOrigin: '33 76' });
+  gsap.set(d, { svgOrigin: '87 76' });
+  gsap.set(eclat, { svgOrigin: '60 6' });
+  const pose = () => { gsap.set(g, { rotation: -4 }); gsap.set(d, { rotation: 4 }); gsap.set(eclat, { opacity: 0, scale: 0.4 }); };
+  let enCours = false;
+  const jouer = () => {
+    if (enCours) return;
+    enCours = true;
+    gsap.timeline({ onComplete: () => { enCours = false; } })
+      .to(g, { rotation: 11.5, duration: 0.45, ease: 'power2.in' }, 0)
+      .to(d, { rotation: -11.5, duration: 0.45, ease: 'power2.in' }, 0)
+      .fromTo(eclat, { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1.15, duration: 0.22, ease: 'power2.out' }, 0.42)
+      .to(eclat, { opacity: 0, duration: 0.35 }, 0.75)
+      .to(g, { rotation: -4, duration: 0.7, ease: 'back.out(3)' }, 0.47)
+      .to(d, { rotation: 4, duration: 0.7, ease: 'back.out(3)' }, 0.47);
+  };
+  pose();
+  if (retour() || !ST) return;
+  gsap.set(g, { rotation: -16 });
+  gsap.set(d, { rotation: 16 });
+  ST.create({ trigger: svg, start: 'top 85%', once: true, onEnter: jouer });
+  svg.addEventListener('pointerenter', jouer);
+}
+
 /* ——— Le moment : Michel s'ouvre ——— */
 function sceneMichel() {
   const sec = document.querySelector('section.michel');
@@ -152,8 +184,11 @@ function sceneMichel() {
     .fromTo(camion, { scale: 1, xPercent: 0, y: 0 }, { scale: () => (innerWidth < 761 ? 2.9 : 2.3), xPercent: 10.6, y: decalageY, duration: 16, ease: 'power2.inOut', immediateRender: false }, 64)
     .set(ardoise, { visibility: 'visible' }, 73.9)
     .fromTo(ardoise, { clipPath: 'inset(50% 50% 50% 50% round 20px)' }, { clipPath: 'inset(0% 0% 0% 0% round 20px)', duration: 10, ease: 'power2.out' }, 74)
-    .fromTo('.ardoise-formule', { clipPath: 'inset(0% 100% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 6, stagger: 3 }, 82)
     .to({}, { duration: 6 }, 94);
+  /* v3 : chaque formule part cachée dès le début (un fromTo en cascade ne posait l'état de départ que sur la première). */
+  const formules = [...sec.querySelectorAll('.ardoise-formule')];
+  tl.set(formules, { clipPath: 'inset(0% 100% 0% 0%)' }, 0);
+  formules.forEach((f, i) => tl.fromTo(f, { clipPath: 'inset(0% 100% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 6, immediateRender: false }, 82 + i * 3));
 
   /* Au clavier : une formule qui reçoit le focus amène directement à la fin de la scène, ardoise ouverte. */
   ardoise.addEventListener('focusin', () => {
@@ -164,22 +199,26 @@ function sceneMichel() {
 
 /* ——— Le verre de l'appel final ——— */
 function verreFinal() {
-  const sec = document.querySelector('section.fin');
-  const verre = sec && sec.querySelector('.logo-verre');
-  if (!verre || !gsap || !ST) return;
-  gsap.timeline({ scrollTrigger: { trigger: sec, start: 'top 85%', end: 'center 55%', scrub: 0.5 } })
-    .fromTo(verre, { '--coeur': 0 }, { '--coeur': 1, duration: 2, ease: 'none' }, 0)
-    .fromTo(verre, { '--vide': '50.5%' }, { '--vide': '19%', duration: 8, ease: 'power1.out' }, 1);
+  /* v3 : tout verre du logo marqué [data-remplir] (fin de l'accueil, carte d'appel pro) se remplit au défilement. */
+  if (!gsap || !ST) return;
+  document.querySelectorAll('.logo-verre[data-remplir]').forEach((verre) => {
+    const sec = verre.closest('section');
+    gsap.timeline({ scrollTrigger: { trigger: sec, start: 'top 85%', end: 'center 55%', scrub: 0.5 } })
+      .fromTo(verre, { '--coeur': 0 }, { '--coeur': 1, duration: 2, ease: 'none' }, 0)
+      .fromTo(verre, { '--vide': '50.5%' }, { '--vide': '19%', duration: 8, ease: 'power1.out' }, 1);
+  });
 }
 
 /* ——— Carte cadeau : composée en direct ——— */
 function carteCadeau() {
   const form = document.querySelector('[data-composeur]');
-  const carte = document.querySelector('[data-carte-live]');
-  if (!form || !carte) return;
-  const montant = carte.querySelector('[data-cc-montant]');
-  const pour = carte.querySelector('[data-cc-pour]');
-  const de = carte.querySelector('[data-cc-de]');
+  const cartes = [...document.querySelectorAll('[data-carte-live]')];
+  if (!form || !cartes.length) return;
+  /* v3 : la carte de l'ouverture et l'aperçu collant à côté du formulaire suivent la saisie ensemble. */
+  const tous = (sel) => cartes.map((k) => k.querySelector(sel));
+  const montant = tous('[data-cc-montant]');
+  const pour = tous('[data-cc-pour]');
+  const de = tous('[data-cc-de]');
   const recap = document.querySelector('[data-cc-recap]');
   const fmt = (n) => `${n} €`;
   const lire = () => {
@@ -190,11 +229,11 @@ function carteCadeau() {
     if (libre) libre.closest('.cc-libre').hidden = !(choisi && choisi.value === 'libre');
     const p = form.querySelector('[name="pour"]').value.trim();
     const d = form.querySelector('[name="de"]').value.trim();
-    montant.textContent = fmt(v || '…');
-    pour.textContent = p ? `Pour ${p}` : '';
-    de.textContent = d ? `De la part de ${d}` : '';
+    montant.forEach((el) => { el.textContent = fmt(v || '…'); });
+    pour.forEach((el) => { el.textContent = p ? `Pour ${p}` : ''; });
+    de.forEach((el) => { el.textContent = d ? `De la part de ${d}` : ''; });
     if (recap) recap.textContent = `Carte cadeau de ${fmt(v || '…')}${p ? `, pour ${p}` : ''}`;
-    if (gsap) gsap.fromTo(carte, { rotateY: -6 }, { rotateY: 0, duration: 0.6, ease: 'power3.out', overwrite: true });
+    if (gsap) gsap.fromTo(cartes, { rotateY: -6 }, { rotateY: 0, duration: 0.6, ease: 'power3.out', overwrite: true });
   };
   form.addEventListener('input', lire);
   form.addEventListener('change', lire);
@@ -211,7 +250,7 @@ function devis() {
       if (ch.type === 'radio' || ch.type === 'checkbox') ch.checked = ch.value === v; else ch.value = v;
     });
   });
-  import('./fpe.js?v=2').then((m) => m.init(fpe, { mailto: 'contact@tanine.fr', sujet: 'Demande de devis Tanine' })).catch((e) => console.error(e));
+  import('./fpe.js?v=3').then((m) => m.init(fpe, { mailto: 'contact@tanine.fr', sujet: 'Demande de devis Tanine' })).catch((e) => console.error(e));
   fpe.addEventListener('formulaire:envoye', () => {
     const fin = fpe.querySelector('.fpe__fin');
     if (fin) setTimeout(() => { aller(fin.getBoundingClientRect().top + scrollY - 120); fin.focus({ preventScroll: true }); }, 60);
@@ -235,6 +274,7 @@ demarrer({
     tournee();
     occasions();
     banquet();
+    trinquer();
   },
   /* Intro, moins de 3 s : le cœur du verre rougit, le vin monte, la ligne « Bar · Cave · Nomade » apparaît,
      puis le verre glisse jusqu'à l'objet d'ouverture de la page et le panneau s'ouvre en cercle depuis lui. */

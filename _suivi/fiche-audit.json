@@ -1,23 +1,23 @@
 {
  "depot": "tanine-maquette",
- "resume": "Direction « Michel arrive » : blanc du camion, vert d'eau des tables et rouge du logo, Young Serif et Figtree. L'accueil a pour moment « Michel s'ouvre » : le wine truck dessiné en code arrive au défilement, lève son volet et l'ardoise des trois formules vient en plein écran, chaque formule menant au devis prérempli. Six pages au même niveau, une ouverture par page.",
- "source": "script d'audit de la skill (standard, passe des formats et relances ciblées, v1 : 0 échec), inventaire de la bibliothèque et lecture des captures.",
+ "resume": "Direction « Michel arrive » : blanc du camion, vert d'eau des tables et rouge du logo, Young Serif et Figtree. Moment de l'accueil, « Michel s'ouvre » : le wine truck dessiné en code arrive au défilement, lève son volet et l'ardoise des trois formules vient en plein écran. La v2 ajoute une petite mise en scène tirée du vin dans chaque section (guirlande, bouchon, étiquettes, petit camion, verres qui se remplissent).",
+ "source": "script d'audit de la skill (v2 : standard et passe des formats, 0 échec), inventaire de la bibliothèque et lecture des captures.",
  "c": [
   [
-   12,
-   "Michel qui s'ouvre sur l'ardoise : un vrai moment tiré du métier ; intro du verre qui se remplit ; pages intérieures plus classiques"
+   13,
+   "Michel qui s'ouvre sur l'ardoise, plus une petite surprise par section (guirlande, bouchon, petit camion, verres du banquet)"
   ],
   [
    13,
    "palette prise dans les photos du client et tenue partout ; Young Serif chaleureuse ; illustrations générées dans la même lumière"
   ],
   [
-   11,
-   "scène collante riche ; ailleurs apparitions, parallaxe, rideaux, trait qui se trace et verre final ; pas de WebGL"
+   13,
+   "scène collante riche et mises en scène propres à chaque section ; boucles à l'écran seulement ; pas de WebGL"
   ],
   [
-   7,
-   "ardoise qui mène au devis prérempli, carte cadeau composée en direct, devis en étapes"
+   8,
+   "ardoise vers le devis prérempli, carte cadeau composée en direct, devis en étapes, cartes qui s'inclinent au survol"
   ],
   [
    14,
@@ -29,7 +29,7 @@
   ],
   [
    9,
-   "intro sous 3 s ; 7 % d'images lentes sur l'accueil ralenti (scène), 0 à 1 % ailleurs"
+   "intro sous 3 s ; 0 à 2 % d'images lentes sur ordinateur ralenti"
   ],
   [
    4,
@@ -42,9 +42,9 @@
  ],
  "forts": [
   "Le moment est le métier : le camion ouvre son volet et l'ardoise montre les vrais prix.",
+  "Chaque section a sa petite mise en scène tirée du vin, sans surcharge.",
   "Le verre du logo devient l'intro et l'appel final.",
-  "Une ouverture différente par page dans un seul système de couleurs.",
-  "Carte cadeau composée en direct et devis prérempli depuis l'ardoise."
+  "Une ouverture différente par page dans un seul système de couleurs."
  ],
  "bloquants": [],
  "importants": [
@@ -76,8 +76,12 @@
    "99 % de l'écran sur ordinateur, 100 % sur téléphone, 3,6 à 4,2 écrans"
   ],
   [
-   "Intro",
-   "2,6 à 2,9 s"
+   "Effets du plan",
+   "10 sur 10 présents"
+  ],
+  [
+   "Fluidité",
+   "0 à 2 % d'images lentes"
   ]
  ]
 }

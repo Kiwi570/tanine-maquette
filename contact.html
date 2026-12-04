@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#FAF6EF">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -131,6 +131,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div class="fpe__tete">
       <h2 class="fpe__h2" data-anime="lignes">Votre demande de devis</h2>
       <p class="fpe__intro">Trois étapes, deux minutes. Rien n&#39;est envoyé dans cette maquette.</p>
+      <div class="vive-voix" data-anime>
+        <figure class="media vive-voix-photo" style="--cadrage:66% 31%">
+  <picture>
+    <img src="/assets/images/clemence-1320.webp" srcset="/assets/images/clemence-640.webp 640w, /assets/images/clemence-960.webp 960w, /assets/images/clemence-1320.webp 1320w" sizes="80px" alt="Clémence Pinna" width="1320" height="1650" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p><strong>Plutôt de vive voix ?</strong><span>Clémence répond au téléphone : <a href="tel:+33745246624">07 45 24 66 24</a></span></p>
+      </div>
     </div>
     <div class="fpe__carton">
       <form class="fpe__form" novalidate action="#">
@@ -159,7 +167,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <div class="fpe__champ"><label for="d-email">E-mail</label><input id="d-email" name="email" type="email" autocomplete="email" required></div>
           <div class="fpe__champ"><label for="d-tel">Téléphone (facultatif)</label><input id="d-tel" name="tel" type="tel" autocomplete="tel"></div>
           <div class="fpe__champ"><label for="d-message">Votre message (facultatif)</label><textarea id="d-message" name="message" rows="4"></textarea></div>
-          <label class="fpe__case"><input type="checkbox" name="accord" required data-hors-recap><span>J&#39;accepte que ces informations servent à me répondre. Politique de confidentialité : à compléter.</span></label>
+          <label class="fpe__case"><input type="checkbox" name="accord" required data-hors-recap><span>J&#39;accepte que ces informations servent à me répondre.</span></label>
         </fieldset>
         <fieldset class="fpe__etape" data-etape="Récapitulatif" data-recap>
           <legend class="fpe__legende"><h3 class="fpe__titre">Tout est juste ?</h3></legend>

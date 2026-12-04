@@ -1,5 +1,22 @@
 # Changements
 
+## v3 (4 décembre 2026)
+
+Audit complet de l'expérience (organisation, visuels, animations, fluidité), puis ajustements.
+
+- Accueil, ardoise des formules : les formules Dégustation et Grand banquet s'affichaient avant leur tour, puis disparaissaient et réapparaissaient. Elles se dévoilent maintenant l'une après l'autre, de gauche à droite, sur ordinateur et sur téléphone.
+- Particuliers, ouverture : le prix d'appel « dès 15 € » passe en haut du bandeau photo. Il est visible dès le premier écran, au lieu d'être coupé sous la ligne de flottaison.
+- Particuliers, occasions : le titre et le texte à gauche, les étiquettes à droite, sur ordinateur. La section est plus courte et mieux remplie.
+- Particuliers, fiches des formules : sur téléphone, les repères Invités, Vins et Durée restent côte à côte, ce qui raccourcit chaque fiche d'un demi-écran.
+- Particuliers, « Ce qui est compris » : les cinq pictos se dessinent au trait et se remplissent de rose, comme sur l'accueil.
+- Particuliers, bande d'appel : deux verres trinquent quand la bande arrive à l'écran, puis à nouveau au survol.
+- Professionnels, occasions : un picto dessiné au trait pour chaque occasion (verres, bouteille, Michel, coupe, pomme normande, cadeau).
+- Professionnels, appel final : la carte prend toute la largeur avec le verre du logo qui se remplit, comme à la fin de l'accueil.
+- Carte cadeau : un aperçu de la carte reste à côté du formulaire pendant la saisie (montant, « Pour », « De la part de »). « Ce que la carte permet » devient une bande de trois cartes.
+- Contact : à côté du devis, un encadré « Plutôt de vive voix ? » avec la photo de Clémence et son numéro. La colonne reste visible pendant les étapes.
+- Formulaires : la mention « Politique de confidentialité : à compléter » est retirée du formulaire de la carte cadeau et de celui du devis. Elle reste dans le pied de page.
+- Pied de page sur téléphone : Sommaire et Suivre Michel côte à côte, ce qui raccourcit le pied de page d'un tiers.
+
 ## v2 (3 décembre 2026)
 
 Plus de petites animations, une mise en scène par section quand le contenu s'y prête (demande de l'utilisateur, en comparaison avec les maquettes de la skill précédente).

@@ -4,14 +4,19 @@ import { html, brut } from '../../outils/gabarit.mjs';
 
 export const page = { cle: 'particuliers', fichier: 'particuliers', imagePartage: 'grok/particuliers-ouverture-1280.webp' };
 
-const ic = (d) => brut(`<svg viewBox="0 0 48 48" aria-hidden="true">${d}</svg>`);
+/* v3 : pictogrammes dessinés au trait à l'arrivée (pathLength), avec une touche rose qui se remplit. */
+const ic = (d, effet = '') => brut(`<svg viewBox="0 0 48 48" aria-hidden="true"${effet ? ` data-effet="${effet}"` : ''}>${d}</svg>`);
 const icones = [
-  ic('<path d="M4 34V14a3 3 0 0 1 3-3h24l6 9 6 3v11z"/><circle cx="13" cy="36" r="4"/><circle cx="35" cy="36" r="4"/>'),
-  ic('<path d="M14 4h20c1 10-2 17-10 18C16 21 13 14 14 4z"/><path d="M24 22v18M16 44h16"/>'),
-  ic('<path d="M6 40h36M10 40V22h28v18M16 22V12h16v10"/>'),
-  ic('<path d="M10 8h28l-4 32H14z"/><path d="M12 20h24"/>'),
-  ic('<rect x="6" y="18" width="36" height="16" rx="8"/><circle cx="16" cy="26" r="2"/><circle cx="26" cy="24" r="2"/><circle cx="33" cy="28" r="2"/>'),
+  ic('<path class="pv-vin" d="M9 18h16v6H9z"/><path pathLength="1" d="M4 34V14a3 3 0 0 1 3-3h24l6 9 6 3v11z"/><circle pathLength="1" cx="13" cy="36" r="4"/><circle pathLength="1" cx="35" cy="36" r="4"/><path pathLength="1" d="M8 17h18v8H8z"/>', 'compris'),
+  ic('<path class="pv-vin" d="M15 12h18c0 5-3 9-9 10-6-1-9-5-9-10z"/><path pathLength="1" d="M14 4h20c1 10-2 17-10 18C16 21 13 14 14 4z"/><path pathLength="1" d="M24 22v18M16 44h16"/>'),
+  ic('<path class="pv-vin" d="M10 22h28v5H10z"/><path pathLength="1" d="M6 40h36"/><path pathLength="1" d="M10 40V22h28v18"/><path pathLength="1" d="M16 22V12h16v10"/>'),
+  ic('<path class="pv-vin" d="M12.5 28h23L34 40H14z"/><path pathLength="1" d="M10 8h28l-4 32H14z"/><path pathLength="1" d="M12 20h24"/>'),
+  ic('<circle class="pv-vin" cx="26" cy="24" r="3"/><rect pathLength="1" x="6" y="18" width="36" height="16" rx="8"/><circle pathLength="1" cx="16" cy="26" r="2"/><circle pathLength="1" cx="33" cy="28" r="2"/>'),
 ];
+
+/* v3 : deux verres qui trinquent dans la bande d'appel (une fois à l'arrivée, puis au survol). */
+const verreTq = (x) => `<path class="tq-vin" d="M${x - 11.5} 22h23c0 10-4 17-11.5 19-7.5-2-11.5-9-11.5-19z"/><path class="tq-trait" d="M${x - 13} 10h26c2 18-3 30-13 32-10-2-15-14-13-32zM${x} 42v32M${x - 10} 76h20"/>`;
+const TRINQUER = brut(`<svg class="trinquer" viewBox="0 0 120 84" aria-hidden="true" data-effet="trinquer"><g class="tq-g">${verreTq(33)}</g><g class="tq-d">${verreTq(87)}</g><g class="tq-eclat"><path d="M60 6V-2M51 8l-5-6M69 8l5-6"/></g></svg>`);
 
 export default (c) => {
   const t = (k) => c.t(`particuliers.${k}`);
@@ -68,8 +73,8 @@ export default (c) => {
 <section class="compris" id="compris">
   <div class="conteneur">
     <h2 data-anime="lignes">${t('comprisT')}</h2>
-    <ul class="compris-liste" data-anime="cascade">
-      ${[1, 2, 3, 4, 5].map((i) => html`<li><span class="compris-icone">${icones[i - 1]}</span><h3>${t(`c${i}t`)}</h3><p>${t('c' + i)}</p></li>`)}
+    <ul class="compris-liste" data-anime="cascade" data-pictos>
+      ${[1, 2, 3, 4, 5].map((i) => html`<li><span class="compris-icone picto">${icones[i - 1]}</span><h3>${t(`c${i}t`)}</h3><p>${t('c' + i)}</p></li>`)}
     </ul>
   </div>
 </section>
@@ -94,6 +99,7 @@ export default (c) => {
 
 <section class="bande-appel" id="appel">
   <div class="conteneur bande-grille">
+    ${TRINQUER}
     <div><h2 data-anime="lignes">${t('finT')}</h2><p>${t('finTexte')}</p></div>
     <p class="bande-actions">${c.lien('contact', { ancre: 'devis', classe: 'bouton', texte: t('finAction') })}<a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></p>
   </div>

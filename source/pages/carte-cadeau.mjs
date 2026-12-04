@@ -44,10 +44,17 @@ export default (c) => {
       <button type="submit" class="bouton">${t('commander')}</button>
       <p data-message-envoi role="status" tabindex="-1" hidden></p>
     </form>
-    <aside class="offre">
-      <h2 data-anime="lignes">${t('offreT')}</h2>
-      <ul data-anime="cascade">${[1, 2, 3].map((i) => html`<li><h3>${t(`of${i}t`)}</h3><p>${t('of' + i)}</p></li>`)}</ul>
-    </aside>
+    <div class="composer-apercu" aria-hidden="true">
+      <p class="composer-apercu-titre">${t('apercu')}</p>
+      ${carteCadeau(c, { montant: '60 €', pour: '', de: '', attrs: 'data-carte-live' })}
+    </div>
+  </div>
+</section>
+
+<section class="offre" id="offre">
+  <div class="conteneur">
+    <h2 data-anime="lignes">${t('offreT')}</h2>
+    <ul data-anime="cascade">${[1, 2, 3].map((i) => html`<li><h3>${t(`of${i}t`)}</h3><p>${t('of' + i)}</p></li>`)}</ul>
   </div>
 </section>
 

@@ -6,6 +6,17 @@ const VERRES = ["<svg class=\"bv\" viewBox=\"0 0 60 110\" aria-hidden=\"true\"><
 
 export const page = { cle: 'professionnels', fichier: 'professionnels', imagePartage: 'grok/pro-ouverture-1280.webp' };
 
+/* v3 : un pictogramme dessiné au trait par occasion (même geste que les promesses de l'accueil). */
+const pic = (d, effet = '') => brut(`<svg viewBox="0 0 48 48" aria-hidden="true"${effet ? ` data-effet="${effet}"` : ''}>${d}</svg>`);
+const PICTOS = [
+  pic('<path class="pv-vin" d="M9 11h10c0 4-2 7-5 8-3-1-5-4-5-8z"/><path class="pv-vin" d="M29 11h10c0 4-2 7-5 8-3-1-5-4-5-8z"/><path pathLength="1" d="M8 6h12c1 8-2 13-6 14-4-1-7-6-6-14z"/><path pathLength="1" d="M14 20v14M9 38h10"/><path pathLength="1" d="M28 6h12c1 8-2 13-6 14-4-1-7-6-6-14z"/><path pathLength="1" d="M34 20v14M29 38h10"/><path pathLength="1" d="M24 6V2M20 7l-2-3M28 7l2-3"/>', 'pro-pictos'),
+  pic('<path class="pv-vin" d="M15 30h18v11a2 2 0 0 1-2 2H17a2 2 0 0 1-2-2z"/><path pathLength="1" d="M20 4h8v9c0 3 6 5 6 12v17a2 2 0 0 1-2 2H16a2 2 0 0 1-2-2V25c0-7 6-9 6-12z"/><path pathLength="1" d="M24 26l1.8 3.6 4 .6-2.9 2.8.7 4-3.6-1.9-3.6 1.9.7-4-2.9-2.8 4-.6z"/>'),
+  pic('<path class="pv-vin" d="M9 18h16v6H9z"/><path pathLength="1" d="M4 34V14a3 3 0 0 1 3-3h24l6 9 6 3v11z"/><circle pathLength="1" cx="13" cy="36" r="4"/><circle pathLength="1" cx="35" cy="36" r="4"/><path pathLength="1" d="M8 17h18v8H8z"/>'),
+  pic('<path class="pv-vin" d="M15 10h18v4a9 9 0 0 1-18 0z"/><path pathLength="1" d="M14 6h20v8a10 10 0 0 1-20 0z"/><path pathLength="1" d="M14 9H8a6 6 0 0 0 6 8M34 9h6a6 6 0 0 1-6 8"/><path pathLength="1" d="M24 24v8M18 32h12v8H18zM15 40h18"/>'),
+  pic('<path class="pv-vin" d="M11 26h26c-1 7-7 13-13 12-6 1-12-5-13-12z"/><path pathLength="1" d="M24 14c-4-4-14-3-14 9 0 9 7 17 14 15 7 2 14-6 14-15 0-12-10-13-14-9z"/><path pathLength="1" d="M24 14c0-4 2-7 5-8"/><path pathLength="1" d="M25 10c3-3 8-2 9 0-3 3-7 2-9 0z"/>'),
+  pic('<path class="pv-vin" d="M22 20h4v20h-4z"/><path pathLength="1" d="M8 20h32v20H8z"/><path pathLength="1" d="M6 14h36v6H6z"/><path pathLength="1" d="M24 14c-4-6-10-6-10-2s6 2 10 2c4 0 10 2 10-2s-6-4-10 2z"/>'),
+];
+
 export default (c) => {
   const t = (k) => c.t(`pro.${k}`);
   const f = c.donnees.formules;
@@ -25,8 +36,8 @@ export default (c) => {
 
 <section class="pro-occasions conteneur" id="occasions">
   <h2 data-anime="lignes">${t('occasionsT')}</h2>
-  <ul data-anime="cascade">
-    ${[1, 2, 3, 4, 5, 6].map((i) => html`<li><h3>${t(`o${i}t`)}</h3><p>${t('o' + i)}</p></li>`)}
+  <ul data-anime="cascade" data-pictos>
+    ${[1, 2, 3, 4, 5, 6].map((i) => html`<li><span class="pro-picto picto">${PICTOS[i - 1]}</span><h3>${t(`o${i}t`)}</h3><p>${t('o' + i)}</p></li>`)}
   </ul>
 </section>
 
@@ -77,9 +88,17 @@ export default (c) => {
 
 <section class="carte-appel conteneur" id="appel">
   <div class="carte-appel-boite">
-    <h2 data-anime="lignes">${t('finT')}</h2>
-    <p>${t('finTexte')}</p>
-    <p class="bande-actions">${c.lien('contact', { ancre: 'devis', params: 'occasion=entreprise', classe: 'bouton bouton--clair', texte: t('finAction') })}<a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></p>
+    <div class="carte-appel-texte">
+      <h2 data-anime="lignes">${t('finT')}</h2>
+      <p>${t('finTexte')}</p>
+      <p class="bande-actions">${c.lien('contact', { ancre: 'devis', params: 'occasion=entreprise', classe: 'bouton bouton--clair', texte: t('finAction') })}<a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></p>
+    </div>
+    <div class="carte-appel-verre" aria-hidden="true">
+      <div class="logo-verre logo-verre--clair" data-remplir>
+        <img class="logo-verre-trait" src="/assets/images/logo-tanine-clair.png" alt="" width="640" height="312" loading="lazy">
+        <span class="logo-verre-vin" data-effet="verre-pro"></span><span class="logo-verre-coeur"></span>
+      </div>
+    </div>
   </div>
 </section>
 `;

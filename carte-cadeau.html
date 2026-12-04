@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#FAF6EF">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -142,15 +142,27 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <div class="champ"><label for="cc-de">De la part de</label><input id="cc-de" name="de" autocomplete="given-name" maxlength="40"></div>
       <div class="champ"><label for="cc-message">Un petit mot (facultatif)</label><textarea id="cc-message" name="message" rows="3" maxlength="300"></textarea></div>
       <div class="champ"><label for="cc-email">Votre e-mail, pour recevoir le bon</label><input id="cc-email" name="email" type="email" autocomplete="email" required></div>
-      <p class="mention-donnees">Votre e-mail sert seulement à vous envoyer le bon. Politique de confidentialité : à compléter. La vente d&#39;alcool est interdite aux mineurs.</p>
+      <p class="mention-donnees">Votre e-mail sert seulement à vous envoyer le bon. La vente d&#39;alcool est interdite aux mineurs.</p>
       <p class="cc-recap" aria-live="polite" data-cc-recap></p>
       <button type="submit" class="bouton">Commander la carte</button>
       <p data-message-envoi role="status" tabindex="-1" hidden></p>
     </form>
-    <aside class="offre">
-      <h2 data-anime="lignes">Ce que la carte permet</h2>
-      <ul data-anime="cascade"><li><h3>Un cours de dégustation</h3><p>En petit groupe, autour d&#39;un thème : initiation, vins normands ou prestige.</p></li><li><h3>Un événement</h3><p>Une soirée Tanine, un bar à vins avec Michel.</p></li><li><h3>Des vins de la cave</h3><p>Des vins d&#39;artisans, choisis selon les goûts.</p></li></ul>
-    </aside>
+    <div class="composer-apercu" aria-hidden="true">
+      <p class="composer-apercu-titre">Votre carte, en direct</p>
+      <div class="carte-cadeau" data-carte-live>
+  <svg class="cc-trace" viewBox="0 0 400 252" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 190C80 120 150 230 230 160S360 70 420 110" fill="none" stroke="#FAF6EF" stroke-width="3"/></svg>
+  <span class="cc-haut">Carte cadeau</span>
+  <span class="cc-montant" data-cc-montant>60 €</span>
+  <span class="cc-noms"><span data-cc-pour></span><span data-cc-de></span></span>
+  <img class="cc-logo" src="/assets/images/logo-tanine.png" alt="Tanine" width="640" height="312" loading="lazy">
+</div>
+    </div>
+  </div>
+</section>
+<section class="offre" id="offre">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Ce que la carte permet</h2>
+    <ul data-anime="cascade"><li><h3>Un cours de dégustation</h3><p>En petit groupe, autour d&#39;un thème : initiation, vins normands ou prestige.</p></li><li><h3>Un événement</h3><p>Une soirée Tanine, un bar à vins avec Michel.</p></li><li><h3>Des vins de la cave</h3><p>Des vins d&#39;artisans, choisis selon les goûts.</p></li></ul>
   </div>
 </section>
 <section class="cave" id="vins">

@@ -675,10 +675,10 @@ html:not(.js) .gh-bulbe, html.secours .gh-bulbe, html[data-arrivee="retour"] .gh
 @media (max-width: 760px) { .guirlande-hero { top: -10px; } }
 
 /* Pictos des promesses : le trait se dessine, puis le vin (ou la vitre) se remplit. */
-.promesse-icone svg { overflow: visible; transform-origin: 50% 60%; }
-.promesse-icone path[pathLength], .promesse-icone circle[pathLength] { stroke-dasharray: 1; stroke-dashoffset: 0; }
-.promesse-icone .pv-vin { fill: var(--rose); stroke: none; transform-box: fill-box; transform-origin: 50% 100%; }
-html.js:not(.secours):not([data-arrivee="retour"]) .promesses:not(.trace) .promesse-icone [pathLength] { stroke-dashoffset: 1; }
+.picto svg { overflow: visible; transform-origin: 50% 60%; }
+.picto [pathLength] { stroke-dasharray: 1; stroke-dashoffset: 0; }
+.picto .pv-vin { fill: var(--rose); stroke: none; transform-box: fill-box; transform-origin: 50% 100%; }
+html.js:not(.secours):not([data-arrivee="retour"]) [data-pictos]:not(.trace) .picto [pathLength] { stroke-dashoffset: 1; }
 html.js:not(.secours):not([data-arrivee="retour"]) .promesses:not(.trace) .pv-vin { transform: scaleY(0); }
 html.js:not(.secours):not([data-arrivee="retour"]) .promesses:not(.trace) .promesse-icone svg { transform: scale(.7) rotate(-8deg); }
 
@@ -723,3 +723,66 @@ html.js:not(.secours):not([data-arrivee="retour"]) .occasions-liste:not(.posees)
 html.js:not(.secours):not([data-arrivee="retour"]) .banquet-verres li { --plein: 0; }
 @media (max-width: 420px) { .banquet-verres { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 html.js:not(.secours):not([data-arrivee="retour"]) .avis-liste:not(.posees) .etiquette { opacity: 0; }
+
+/* — v3 : audit d'expérience, ajustements — */
+/* Particuliers : le prix d'appel en haut du bandeau, visible dès le premier écran (ordinateur et téléphone). */
+.po-prix { top: clamp(16px, 3vw, 40px); bottom: auto; }
+/* Particuliers : occasions sur deux colonnes à l'ordinateur (titre et texte à gauche, étiquettes à droite). */
+@media (min-width: 901px) {
+  .occasions { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); column-gap: clamp(32px, 5vw, 80px); align-items: center; }
+  .occasions h2 { grid-column: 1; grid-row: 1; align-self: end; }
+  .occasions-liste { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
+  .occasions-texte { grid-column: 1; grid-row: 2; align-self: start; margin: 0; }
+}
+/* Fiches : les trois repères restent côte à côte au téléphone (page plus courte, lecture d'un coup d'œil). */
+@media (max-width: 760px) and (min-width: 360px) {
+  .fiche-faits { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .fiche-faits div { padding: 10px; }
+  .fiche-faits dt { font-size: .8rem; }
+  .fiche-faits dd { font-size: .95rem; line-height: 1.3; }
+}
+/* Pictogrammes dessinés : occasions pro. */
+.pro-picto svg { display: block; width: 44px; height: 44px; margin-bottom: 10px; fill: none; stroke: var(--accent); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+/* Particuliers, bande d'appel : les deux verres qui trinquent. */
+.bande-grille { grid-template-columns: auto minmax(0, 1fr) auto; }
+.trinquer { width: clamp(84px, 8vw, 116px); height: auto; overflow: visible; cursor: default; }
+.trinquer .tq-trait, .trinquer .tq-eclat path { fill: none; stroke: var(--texte); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.trinquer .tq-vin { fill: var(--accent); }
+html.js:not(.secours):not([data-arrivee="retour"]) .trinquer .tq-eclat { opacity: 0; }
+@media (max-width: 760px) { .bande-grille { grid-template-columns: minmax(0, 1fr); } .trinquer { width: 92px; } }
+/* Professionnels : la carte d'appel prend toute la largeur, avec le verre du logo qui se remplit. */
+.carte-appel-boite { max-width: none; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); align-items: center; gap: clamp(24px, 4vw, 64px); }
+.carte-appel-texte { display: grid; gap: 6px; }
+.carte-appel-verre .logo-verre { width: 100%; max-width: 380px; margin-inline: auto; }
+@media (max-width: 760px) {
+  .carte-appel-boite { grid-template-columns: minmax(0, 1fr); }
+  .carte-appel-verre { order: -1; }
+  .carte-appel-verre .logo-verre { max-width: 220px; margin-inline: 0; }
+}
+/* Carte cadeau : l'aperçu en direct reste à côté du formulaire ; « Ce que la carte permet » en bande. */
+.composer-grille { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.composer-apercu { position: sticky; top: calc(var(--entete-h) + 32px); display: grid; gap: 14px; justify-items: center; padding-top: 8px; perspective: 900px; }
+.composer-apercu-titre { margin: 0; display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: .95rem; color: var(--texte-doux); }
+.composer-apercu-titre::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.composer-apercu .carte-cadeau { max-width: 500px; transform-style: preserve-3d; }
+.offre { background: var(--eau); padding-block: clamp(56px, 8vw, 104px); }
+.offre ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.offre li { background: var(--fond); }
+@media (max-width: 900px) {
+  .composer-grille { grid-template-columns: minmax(0, 1fr); }
+  .composer-apercu { display: none; }
+  .offre ul { grid-template-columns: minmax(0, 1fr); }
+}
+/* Contact : à côté du formulaire, Clémence de vive voix ; la colonne reste visible pendant les étapes. */
+.devis .fpe__tete { position: sticky; top: calc(var(--entete-h) + 32px); }
+.vive-voix { display: flex; align-items: center; gap: 14px; margin-top: 28px; padding: 10px 22px 10px 10px; border-radius: 999px; background: var(--fond); width: fit-content; max-width: 100%; }
+.vive-voix-photo { width: 64px; height: 64px; flex: none; border-radius: 50%; }
+.vive-voix p { margin: 0; display: grid; line-height: 1.35; }
+.vive-voix a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--accent); }
+@media (max-width: 1000px) { .devis .fpe__tete { position: static; } }
+/* Pied de page au téléphone : sommaire et réseaux côte à côte (pied deux fois plus court). */
+@media (max-width: 520px) {
+  .pied-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; }
+  .pied-grille > :nth-child(-n+2) { grid-column: 1 / -1; }
+}
+.vive-voix-photo img { transform: scale(2.6); transform-origin: 66% 31%; }
